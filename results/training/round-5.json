@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-26",
+  "grid": [
+    "###ANAND#",
+    "#####P#A#",
+    "#####P#R#",
+    "R###CUBA#",
+    "I##B###A#",
+    "SAJJANAR#",
+    "H##P##Y##",
+    "I#####U##",
+    "######B##"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "ANAND",
+      "clue": "King director Siddharth ___ wanted to avoid hurting religious sentiments",
+      "topic": "entertainment",
+      "source": {
+        "title": "King to delete Durga Puja scene after controversy: ‘Don’t want to hurt religious sentiments’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-king-siddharth-anand-delete-durga-puja-scene-after-controversy-11021808/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "APPU",
+      "clue": "The writer named the Muse assistant ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "I let Meta’s Muse AI manage parts of my daily life. Here’s what happened",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/i-let-metas-muse-ai-manage-parts-of-my-daily-life-11021484/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "DARAAR",
+      "clue": "Arbaaz played an obsessive husband in his debut film ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Arbaaz Khan says he turned down Akshay Kumar’s role in Khiladi, signed Daraar ‘on the road’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/arbaaz-khan-turned-down-akshay-kumar-role-in-khiladi-signed-daraar-on-the-road-11021764/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "RISHI",
+      "clue": "___ Kapoor reportedly won a casino bet while passed out",
+      "topic": "entertainment",
+      "source": {
+        "title": "Rishi Kapoor passed out in casino after placing a bet, won 4 times: ‘Is this mine?’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/rishi-kapoor-passed-out-casino-after-placing-bet-won-4-times-11021852/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "CUBA",
+      "clue": "A US warship was spotted off ___ as Trump weighed military action",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US warship USS Hershel ‘Woody’ Williams, choppers spotted off Cuba as Trump weighs military action",
+        "url": "https://indianexpress.com/article/world/us-warship-spotted-off-cuba-trump-military-action-11022070/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "BJP",
+      "clue": "The ___ and its ally won the Chandigarh civic polls",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BJP-SAD wins Chandigarh ahead of Punjab elections, AAP faces a rout",
+        "url": "https://indianexpress.com/article/political-pulse/in-battle-for-chandigarh-bjp-trumps-congress-aap-routed-11021776/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 1,
+      "answer": "SAJJANAR",
+      "clue": "Meghana ___ followed Asian bronze with a national title",
+      "topic": "sports",
+      "source": {
+        "title": "Meghana Sajjanar won Asian bronze when 8 months pregnant. Now she’s a National champ 9 months after delivering babygirl",
+        "url": "https://indianexpress.com/article/sports/meghana-sajjanar-national-air-rifle-title-pregnant-comeback-11022102/",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "8D",
+      "direction": "down",
+      "row": 6,
+      "col": 7,
+      "answer": "AYUB",
+      "clue": "Saim ___ is the local player in the Kingsmen pay comparison",
+      "topic": "sports",
+      "source": {
+        "title": "Six times less than Marsh? Multan Sultans owner tells Pakistani players why they can’t match foreign pay",
+        "url": "https://indianexpress.com/article/sports/cricket/multan-sultans-owner-gohar-shah-defends-psl-overseas-spending-ipl-clash-11022011/",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "4D",
+          "guess": "RISHI"
+        },
+        {
+          "word": "7A",
+          "guess": "SAJJANAR"
+        },
+        {
+          "word": "8D",
+          "guess": "AYUB"
+        },
+        {
+          "word": "3D",
+          "guess": "DARAAR"
+        },
+        {
+          "word": "6D",
+          "guess": "BJP"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "4D",
+          "guess": "RISHI"
+        },
+        {
+          "word": "7A",
+          "guess": "SAJJANAR"
+        },
+        {
+          "word": "1A",
+          "guess": "ANAND"
+        },
+        {
+          "word": "3D",
+          "guess": "DARAAR"
+        },
+        {
+          "word": "6D",
+          "guess": "BJP"
+        },
+        {
+          "word": "8D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "CUBA"
+        },
+        {
+          "word": "4D",
+          "guess": "RISHI"
+        },
+        {
+          "word": "7A",
+          "guess": "SAJJANAR"
+        },
+        {
+          "word": "6D",
+          "guess": "BJP"
+        },
+        {
+          "word": "3D",
+          "guess": "DARAAR"
+        },
+        {
+          "word": "2D",
+          "guess": "APPU"
+        },
+        {
+          "word": "8D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

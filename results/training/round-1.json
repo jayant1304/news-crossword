@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-1",
+  "news_date": "2026-12-21",
+  "grid": [
+    "C########",
+    "R####S###",
+    "I####H###",
+    "C####A###",
+    "K##BOSS##",
+    "E##A#T#K#",
+    "TOUR#R#I#",
+    "###UNION#",
+    "BRIN###G#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "CRICKET",
+      "clue": "Jay Shah wants ___ to overtake football worldwide",
+      "topic": "sports",
+      "source": {
+        "title": "Jay Shah says he wants to make cricket a bigger global sport than football",
+        "url": "https://indianexpress.com/article/sports/cricket/jay-shah-says-he-wants-to-make-cricket-a-bigger-global-sport-than-football-11014939/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "SHASTRI",
+      "clue": "Vishy Anand set Ravi ___ straight on chess terminology",
+      "topic": "sports",
+      "source": {
+        "title": "‘They’re called knights, Ravi’: Vishy Anand, Shastri engage in fun banter online",
+        "url": "https://indianexpress.com/article/sports/chess/ravi-shastri-viswanathan-anand-engage-fun-banter-chess-11015215/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "BOSS",
+      "clue": "Yung DSA beat Qazi Touqeer in the Bigg ___ finale",
+      "topic": "entertainment",
+      "source": {
+        "title": "Bigg Boss 20 winner is Yung DSA; Qazi Touqeer is runner-up",
+        "url": "https://indianexpress.com/article/entertainment/television/bigg-boss-20-winner-is-yung-dsa-qazi-touqeer-is-runner-up-11013348/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 5,
+      "col": 4,
+      "answer": "BARUN",
+      "clue": "Jaideep Ahlawat stars alongside ___ Sobti in Pushpak Viman",
+      "topic": "entertainment",
+      "source": {
+        "title": "Pushpak Viman trailer: Jaideep Ahlawat, Barun Sobti, Abhishek Banerjee serve up crime and chaos",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/pushpak-viman-trailer-jaideep-ahlawat-barun-sobti-abhishek-banerjee-serve-up-crime-and-chaos-11014866/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 6,
+      "col": 8,
+      "answer": "KING",
+      "clue": "Shah Rukh Khan film trailing Jawan in advance sales",
+      "topic": "entertainment",
+      "source": {
+        "title": "King advance booking: Shah Rukh Khan film earns Rs 28 cr, but still trails Jawan and Pathaan",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/king-advance-booking-shah-rukh-khan-film-earns-rs-28-cr-but-still-trails-jawan-and-pathaan-11015197/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "TOUR",
+      "clue": "Pune is the city upgrading its roads for the Grand ___",
+      "topic": "sports",
+      "source": {
+        "title": "With Pune Grand Tour & road racing Worlds coming up, city hopes for an upgrade",
+        "url": "https://indianexpress.com/article/sports/pune-grand-tour-road-racing-world-championship-city-upgrade-11015281/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 8,
+      "col": 4,
+      "answer": "UNION",
+      "clue": "The Bharatiya Kisan ___ sought the full trade text",
+      "topic": "current_affairs",
+      "source": {
+        "title": "US trade deal: Cheaper American lentils are worrying Indian farmers",
+        "url": "https://indianexpress.com/article/business/bku-demands-full-text-india-us-trade-deal-ddgs-lentils-farmers-concerns-11015530/",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "BRIN",
+      "clue": "Sergey ___ reportedly gained influence over AI at Google",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Google’s AI power shift? Sergey Brin calling the shots with Pichai left out of loop, report says",
+        "url": "https://indianexpress.com/article/technology/tech-news-technology/google-ai-power-shift-sergey-brin-sundar-pichai-report-11014088/",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "BOSS"
+        },
+        {
+          "word": "3D",
+          "guess": "BARUN"
+        },
+        {
+          "word": "2D",
+          "guess": "SHASTRI"
+        },
+        {
+          "word": "4D",
+          "guess": "KING"
+        },
+        {
+          "word": "5A",
+          "guess": "TOUR"
+        },
+        {
+          "word": "7A",
+          "guess": "BRIN"
+        },
+        {
+          "word": "1D",
+          "guess": "CRICKET"
+        },
+        {
+          "word": "6A",
+          "guess": "UNION"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "BOSS"
+        },
+        {
+          "word": "3D",
+          "guess": "BARUN"
+        },
+        {
+          "word": "4D",
+          "guess": "KING"
+        },
+        {
+          "word": "7A",
+          "guess": "BRIN"
+        },
+        {
+          "word": "5A",
+          "guess": "TOUR"
+        },
+        {
+          "word": "1D",
+          "guess": "CRICKET"
+        },
+        {
+          "word": "2D",
+          "guess": "SHASTRI"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "BOSS"
+        },
+        {
+          "word": "3D",
+          "guess": "BARUN"
+        },
+        {
+          "word": "7A",
+          "guess": "BRIN"
+        },
+        {
+          "word": "4D",
+          "guess": "KING"
+        },
+        {
+          "word": "6A",
+          "guess": "UNION"
+        },
+        {
+          "word": "5A",
+          "guess": "TOUR"
+        },
+        {
+          "word": "1D",
+          "guess": "CRICKET"
+        },
+        {
+          "word": "2D",
+          "guess": "SHASTRI"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

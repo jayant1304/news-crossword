@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-24",
+  "grid": [
+    "##PSLV###",
+    "####A####",
+    "#SHAH##J#",
+    "####I##H#",
+    "HYDERABAD",
+    "##H#U#O##",
+    "##R###L##",
+    "##U#PREM#",
+    "##V######"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "PSLV",
+      "clue": "The Gaganyaan delay follows a January failure of the ___ rocket",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Gaganyaan delay: India’s first uncrewed space mission pushed to 2027",
+        "url": "https://indianexpress.com/article/india/isro-gaganyaan-first-uncrewed-g1-mission-delayed-2027-jitendra-singh-11019342/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "LAHIRU",
+      "clue": "Prince Yadav removed ___ Udara in the second over",
+      "topic": "sports",
+      "source": {
+        "title": "Arshdeep Singh’s new-ball burst dents Lankan hopes, helps India seal series",
+        "url": "https://indianexpress.com/article/sports/cricket/ishan-kishan-bowlers-india-defeat-sri-lanka-seal-series-2nd-t20i-11020113/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "SHAH",
+      "clue": "Johar called Suhana a worthy successor to ___ Rukh Khan",
+      "topic": "entertainment",
+      "source": {
+        "title": "Karan Johar praises King; calls Suhana Khan a worthy successor to Shah Rukh Khan",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/karan-johar-praises-king-calls-suhana-khan-a-worthy-successor-to-shah-rukh-khan-11019842/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "JHA",
+      "clue": "Srijan ___ is the groom at the Kasautii actor’s wedding",
+      "topic": "entertainment",
+      "source": {
+        "title": "Kasautii Zindagi Kay actor Shriya Sharma ties the knot in Goa. Watch",
+        "url": "https://indianexpress.com/article/entertainment/television/kasautii-zindagi-kay-actor-shriya-sharma-ties-the-knot-in-goa-watch-11019773/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "HYDERABAD",
+      "clue": "The Cabinet cleared a six-lane highway from ___ to Vijayawada",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cabinet approves Rs 10,287-crore Hyderabad-Vijayawada highway project",
+        "url": "https://indianexpress.com/article/business/cabinet-approves-hyderabad-vijayawada-highway-six-laning-11019851/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 3,
+      "answer": "DHRUV",
+      "clue": "___ Negi won his first national badminton title",
+      "topic": "sports",
+      "source": {
+        "title": "Dhruv Negi, a retriever with a smash, wins badminton Nationals title",
+        "url": "https://indianexpress.com/article/sports/badminton/dhruv-negi-retriever-smash-wins-badminton-nationals-title-11020151/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 7,
+      "answer": "BOLE",
+      "clue": "MS Dhoni nearly turned down the ___ Jo Koyal ad",
+      "topic": "sports",
+      "source": {
+        "title": "‘Yeh karwarahe ho!’: How MS Dhoni’s viral ‘Bole Jo Koyal’ ad almost didn’t happen",
+        "url": "https://indianexpress.com/article/sports/cricket/how-ms-dhonis-viral-bole-jo-koyal-ad-almost-didnt-happen-11020059/",
+        "published_date": "2026-12-24"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "PREM",
+      "clue": "Faasil plays a politician in the ___ Kumar thriller",
+      "topic": "entertainment",
+      "source": {
+        "title": "Asareeri trailer: Fahadh Faasil is at mercy of a mysterious caller in C Prem Kumar’s thriller",
+        "url": "https://indianexpress.com/article/entertainment/tamil/asareeri-trailer-fahadh-faasil-is-at-mercy-of-a-mysterious-caller-in-c-prem-kumars-thriller-11020067/",
+        "published_date": "2026-12-24"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "7D",
+          "guess": "BOLE"
+        },
+        {
+          "word": "6D",
+          "guess": "DHRUV"
+        },
+        {
+          "word": "8A",
+          "guess": "PREM"
+        },
+        {
+          "word": "5A",
+          "guess": "HYDERABAD"
+        },
+        {
+          "word": "2D",
+          "guess": "LAHIRU"
+        },
+        {
+          "word": "4D",
+          "guess": "GOA"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "7D",
+          "guess": "BOLE"
+        },
+        {
+          "word": "8A",
+          "guess": "PREM"
+        },
+        {
+          "word": "6D",
+          "guess": "DHRUV"
+        },
+        {
+          "word": "5A",
+          "guess": "HYDERABAD"
+        },
+        {
+          "word": "4D",
+          "guess": "JHA"
+        },
+        {
+          "word": "1A",
+          "guess": "PREM"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "SHAH"
+        },
+        {
+          "word": "7D",
+          "guess": "BOLE"
+        },
+        {
+          "word": "8A",
+          "guess": "PREM"
+        },
+        {
+          "word": "5A",
+          "guess": "HYDERABAD"
+        },
+        {
+          "word": "6D",
+          "guess": "DHRUV"
+        },
+        {
+          "word": "4D",
+          "guess": "GOA"
+        },
+        {
+          "word": "1A",
+          "guess": "ISRO"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

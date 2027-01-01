@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-23",
+  "grid": [
+    "####H####",
+    "####APPLE",
+    "TARUN####",
+    "#P##SAMAY",
+    "#O####U##",
+    "#O####L##",
+    "TRIDENTS#",
+    "#V####A##",
+    "#A#KHAN##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "HANS",
+      "clue": "Nihal Sarin beat ___ Niemann despite a passport theft",
+      "topic": "sports",
+      "source": {
+        "title": "‘No clue how I won vs Hans Niemann’: Nihal Sarin’s wild two weeks after passport theft",
+        "url": "https://indianexpress.com/article/sports/chess/how-won-hans-niemann-nihal-sarin-wild-2-weeks-passport-theft-11018437/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "APPLE",
+      "clue": "___ warned iPhone users about a security flaw",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Apple warns iPhone users of security flaw exploited in ‘sophisticated attack’: What to know",
+        "url": "https://indianexpress.com/article/technology/tech-news-technology/apple-iphone-users-security-flaw-exploited-cyber-attack-what-to-know-11018321/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "TARUN",
+      "clue": "___ Chhabra brings private telecom experience to BSNL",
+      "topic": "current_affairs",
+      "source": {
+        "title": "BSNL gets first private-sector chief in Nokia India’s former head",
+        "url": "https://indianexpress.com/article/business/govt-appoints-former-nokia-india-head-tarun-chhabra-as-bsnl-cmd-for-three-year-term-in-first-private-sector-hire-11018655/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "APOORVA",
+      "clue": "___ Mukhija moved to New York in August",
+      "topic": "entertainment",
+      "source": {
+        "title": "Apoorva Mukhija aka The Rebel Kid pays Rs 5.5 lakh rent in New York apartment with sunset view",
+        "url": "https://indianexpress.com/article/entertainment/apoorva-mukhija-aka-the-rebel-kid-pays-rs-5-lakh-rent-new-york-apartment-with-sunset-view-11018373/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 5,
+      "answer": "SAMAY",
+      "clue": "___ Raina denied getting a rule book from Alia Bhatt’s team",
+      "topic": "entertainment",
+      "source": {
+        "title": "Samay Raina denies Alia Bhatt’s team sent ‘rule book’ for Latent 2: ‘Easiest guest to work with’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/samay-raina-denies-alia-bhatts-team-sent-rule-book-for-latent-2-easiest-guest-to-work-with-11017456/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "MULTAN",
+      "clue": "Steve Smith signed a three-year deal with ___ Sultans",
+      "topic": "sports",
+      "source": {
+        "title": "Steve Smith seals three-year PSL deal worth Rs 27 crore with Multan Sultans",
+        "url": "https://indianexpress.com/article/sports/cricket/steve-smith-27-crore-psl-deal-multan-sultans-11017466/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "TRIDENTS",
+      "clue": "The Rajasthan Royals deal also covered the Barbados ___",
+      "topic": "sports",
+      "source": {
+        "title": "Aditya Mittal-led consortium completes Rajasthan Royals acquisition",
+        "url": "https://indianexpress.com/article/sports/cricket/rajasthan-royals-acquisition-aditya-mittal-led-consortium-ipl-sale-11018680/",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "KHAN",
+      "clue": "Genelia holds Farah ___ hostage in the Lock Upp promo",
+      "topic": "entertainment",
+      "source": {
+        "title": "Lock Upp 2 announces release date with a new promo after Govinda joins Alliance 2. Watch",
+        "url": "https://indianexpress.com/article/entertainment/television/lock-upp-2-release-date-new-promo-after-govinda-alliance-2-watch-11018114/",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "SAMAY"
+        },
+        {
+          "word": "6D",
+          "guess": "MULTAN"
+        },
+        {
+          "word": "1D",
+          "guess": "HANS"
+        },
+        {
+          "word": "2A",
+          "guess": "APPLE"
+        },
+        {
+          "word": "7A",
+          "guess": "TRIDENTS"
+        },
+        {
+          "word": "4D",
+          "guess": "APOORVA"
+        },
+        {
+          "word": "3A",
+          "guess": "SARIN"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "SAMAY"
+        },
+        {
+          "word": "1D",
+          "guess": "HANS"
+        },
+        {
+          "word": "6D",
+          "guess": "MULTAN"
+        },
+        {
+          "word": "8A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "4D",
+          "guess": "APOORVA"
+        },
+        {
+          "word": "2A",
+          "guess": "APPLE"
+        },
+        {
+          "word": "3A",
+          "guess": "SARIN"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "SAMAY"
+        },
+        {
+          "word": "1D",
+          "guess": "HANS"
+        },
+        {
+          "word": "6D",
+          "guess": "MULTAN"
+        },
+        {
+          "word": "3A",
+          "guess": "TARUN"
+        },
+        {
+          "word": "2A",
+          "guess": "APPLE"
+        },
+        {
+          "word": "4D",
+          "guess": "APOORVA"
+        },
+        {
+          "word": "7A",
+          "guess": "PRODUCTS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

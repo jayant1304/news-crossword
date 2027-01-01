@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "round-2",
+  "news_date": "2026-12-22",
+  "grid": [
+    "#####GILL",
+    "########I",
+    "SENSEX##G",
+    "###A#B##H",
+    "#S#M#O##T",
+    "#A#SIXERS",
+    "#N#O#####",
+    "STANDING#",
+    "#A#######"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 6,
+      "answer": "GILL",
+      "clue": "A camp for the Australia Tests would occupy Shubman ___",
+      "topic": "sports",
+      "source": {
+        "title": "Plan to make Rohit Sharma captain for Zimbabwe series ditched",
+        "url": "https://indianexpress.com/article/sports/cricket/rohit-sharma-captain-plan-india-ditched-zimbabwe-series-bcci-11015577/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "LIGHTS",
+      "clue": "Ranveer’s proposal took place under the Northern ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Ranveer Allahbadia gets engaged to Juhi Bhatt in Finland: ‘Picked me up in my lowest moment’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/ranveer-allahbadia-gets-engaged-to-juhi-bhatt-in-finland-see-photos-11017040/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "SENSEX",
+      "clue": "The ___ lost 446 points as oil stayed above $90",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Sensex falls 446 points, Nifty slips below 25,500 as crude oil prices stay above $90",
+        "url": "https://indianexpress.com/article/business/sensex-nifty-today-crude-oil-prices-11016748/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 4,
+      "answer": "SAMSON",
+      "clue": "India left out Sanju ___ against Sri Lanka",
+      "topic": "sports",
+      "source": {
+        "title": "Vaibhav Sooryavanshi makes home debut vs Sri Lanka at Rajkot in 1st T20I",
+        "url": "https://indianexpress.com/article/sports/cricket/vaibhav-sooryavanshi-home-debut-vs-sri-lanka-rajkot-1st-t20i-11016761/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "XBOX",
+      "clue": "Microsoft confirmed a widespread ___ outage",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Microsoft Xbox services down, users report sign-in issues across platforms",
+        "url": "https://indianexpress.com/article/world/microsoft-confirms-widespread-xbox-live-outage-sign-in-issue-consoles-pc-cloud-gaming-11016736/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "SANTA",
+      "clue": "PETA wants NORAD to retire ___’s reindeer",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Give Santa Claus an electric upgrade’: PETA asks Norad to retire reindeer from Santa Tracker",
+        "url": "https://indianexpress.com/article/world/santa-tracker-santa-clause-reindeer-electric-sleigh-peta-demand-norad-11015827/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "SIXERS",
+      "clue": "Fraser-McGurk’s 32-ball hundred came against the Sydney ___",
+      "topic": "sports",
+      "source": {
+        "title": "Jake Fraser-McGurk slams fastest century in BBL history",
+        "url": "https://indianexpress.com/article/sports/cricket/jake-fraser-mcgurk-fastest-century-bbl-ipl-psl-11016653/",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "STANDING",
+      "clue": "___ Up was the comedy special hit by the Shiv Sena threat",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Goons have won’: Kunal Kamra pulls out of Mumbai shows after Shiv Sena threat",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/kunal-kamra-cancels-mumbai-shows-of-his-comedy-special-standing-up-11017025/",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "SIXERS"
+        },
+        {
+          "word": "4D",
+          "guess": "SAMSON"
+        },
+        {
+          "word": "3A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "1A",
+          "guess": "GILL"
+        },
+        {
+          "word": "6D",
+          "guess": "CLAUS"
+        },
+        {
+          "word": "5D",
+          "guess": "XBOX"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "STANDING"
+        },
+        {
+          "word": "6D",
+          "guess": "SANTA"
+        },
+        {
+          "word": "2D",
+          "guess": "LIGHTS"
+        },
+        {
+          "word": "3A",
+          "guess": "PRICES"
+        },
+        {
+          "word": "4D",
+          "guess": "SALMAN"
+        },
+        {
+          "word": "7A",
+          "guess": "ACROSS"
+        },
+        {
+          "word": "5D",
+          "guess": "SIGN"
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 3
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "SANTA"
+        },
+        {
+          "word": "3A",
+          "guess": "SENSEX"
+        },
+        {
+          "word": "5D",
+          "guess": "XBOX"
+        },
+        {
+          "word": "7A",
+          "guess": "MEXICO"
+        },
+        {
+          "word": "2D",
+          "guess": "ROCKET"
+        },
+        {
+          "word": "4D",
+          "guess": "SLEIGH"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}
