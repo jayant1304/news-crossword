@@ -1,0 +1,301 @@
+[
+  {
+    "candidates": 70,
+    "layouts": 295,
+    "crossings": 8,
+    "details_by_topic": {
+      "current_affairs": 1
+    },
+    "headlines": 7,
+    "forecast": {
+      "sports_fan": 4.0,
+      "entertainment_fan": 4.0,
+      "current_affairs_fan": 4.0
+    },
+    "date": "2026-12-21",
+    "scores": [
+      8,
+      7,
+      8
+    ],
+    "in_band": 0,
+    "distance": 5,
+    "round": 1,
+    "before": {
+      "sports_fan": {
+        "headline": 0.5,
+        "specialist": 0.5,
+        "outside": 0.5
+      },
+      "entertainment_fan": {
+        "headline": 0.5,
+        "specialist": 0.5,
+        "outside": 0.5
+      },
+      "current_affairs_fan": {
+        "headline": 0.5,
+        "specialist": 0.5,
+        "outside": 0.5
+      }
+    },
+    "after": {
+      "sports_fan": {
+        "headline": 0.987,
+        "specialist": 0.6667,
+        "outside": 0.625
+      },
+      "entertainment_fan": {
+        "headline": 0.987,
+        "specialist": 0.6667,
+        "outside": 0.375
+      },
+      "current_affairs_fan": {
+        "headline": 0.987,
+        "specialist": 0.75,
+        "outside": 0.5
+      }
+    },
+    "gave_up": []
+  },
+  {
+    "candidates": 70,
+    "layouts": 259,
+    "crossings": 8,
+    "details_by_topic": {
+      "sports": 3,
+      "entertainment": 2
+    },
+    "headlines": 3,
+    "forecast": {
+      "sports_fan": 6.21,
+      "entertainment_fan": 5.42,
+      "current_affairs_fan": 5.46
+    },
+    "date": "2026-12-22",
+    "scores": [
+      5,
+      3,
+      3
+    ],
+    "in_band": 1,
+    "distance": 4,
+    "round": 2,
+    "before": {
+      "sports_fan": {
+        "headline": 0.987,
+        "specialist": 0.6667,
+        "outside": 0.625
+      },
+      "entertainment_fan": {
+        "headline": 0.987,
+        "specialist": 0.6667,
+        "outside": 0.375
+      },
+      "current_affairs_fan": {
+        "headline": 0.987,
+        "specialist": 0.75,
+        "outside": 0.5
+      }
+    },
+    "after": {
+      "sports_fan": {
+        "headline": 0.8942,
+        "specialist": 0.9375,
+        "outside": 0.2436
+      },
+      "entertainment_fan": {
+        "headline": 0.8173,
+        "specialist": 0.925,
+        "outside": 0.0769
+      },
+      "current_affairs_fan": {
+        "headline": 0.9712,
+        "specialist": 0.9062,
+        "outside": 0.0577
+      }
+    },
+    "gave_up": [
+      "entertainment_fan"
+    ]
+  },
+  {
+    "candidates": 68,
+    "layouts": 249,
+    "crossings": 8,
+    "details_by_topic": {
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "headlines": 5,
+    "forecast": {
+      "sports_fan": 5.9,
+      "entertainment_fan": 5.17,
+      "current_affairs_fan": 5.88
+    },
+    "date": "2026-12-23",
+    "scores": [
+      6,
+      6,
+      6
+    ],
+    "in_band": 3,
+    "distance": 0,
+    "round": 3,
+    "before": {
+      "sports_fan": {
+        "headline": 0.8942,
+        "specialist": 0.9375,
+        "outside": 0.2436
+      },
+      "entertainment_fan": {
+        "headline": 0.8173,
+        "specialist": 0.925,
+        "outside": 0.0769
+      },
+      "current_affairs_fan": {
+        "headline": 0.9712,
+        "specialist": 0.9062,
+        "outside": 0.0577
+      }
+    },
+    "after": {
+      "sports_fan": {
+        "headline": 0.9303,
+        "specialist": 0.961,
+        "outside": 0.1645
+      },
+      "entertainment_fan": {
+        "headline": 0.8747,
+        "specialist": 0.9545,
+        "outside": 0.0395
+      },
+      "current_affairs_fan": {
+        "headline": 0.9858,
+        "specialist": 0.9455,
+        "outside": 0.0316
+      }
+    },
+    "gave_up": []
+  },
+  {
+    "candidates": 65,
+    "layouts": 206,
+    "crossings": 7,
+    "details_by_topic": {
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "headlines": 5,
+    "forecast": {
+      "sports_fan": 5.94,
+      "entertainment_fan": 5.41,
+      "current_affairs_fan": 5.94
+    },
+    "date": "2026-12-24",
+    "scores": [
+      6,
+      6,
+      5
+    ],
+    "in_band": 3,
+    "distance": 0,
+    "round": 4,
+    "before": {
+      "sports_fan": {
+        "headline": 0.9303,
+        "specialist": 0.961,
+        "outside": 0.1645
+      },
+      "entertainment_fan": {
+        "headline": 0.8747,
+        "specialist": 0.9545,
+        "outside": 0.0395
+      },
+      "current_affairs_fan": {
+        "headline": 0.9858,
+        "specialist": 0.9455,
+        "outside": 0.0316
+      }
+    },
+    "after": {
+      "sports_fan": {
+        "headline": 0.9481,
+        "specialist": 0.9464,
+        "outside": 0.124
+      },
+      "entertainment_fan": {
+        "headline": 0.9046,
+        "specialist": 0.9388,
+        "outside": 0.024
+      },
+      "current_affairs_fan": {
+        "headline": 0.9916,
+        "specialist": 0.7619,
+        "outside": 0.02
+      }
+    },
+    "gave_up": []
+  },
+  {
+    "candidates": 65,
+    "layouts": 289,
+    "crossings": 8,
+    "details_by_topic": {
+      "sports": 1,
+      "entertainment": 1,
+      "current_affairs": 1
+    },
+    "headlines": 5,
+    "forecast": {
+      "sports_fan": 5.93,
+      "entertainment_fan": 5.51,
+      "current_affairs_fan": 5.76
+    },
+    "date": "2026-12-26",
+    "scores": [
+      6,
+      6,
+      6
+    ],
+    "in_band": 3,
+    "distance": 0,
+    "round": 5,
+    "before": {
+      "sports_fan": {
+        "headline": 0.9481,
+        "specialist": 0.9464,
+        "outside": 0.124
+      },
+      "entertainment_fan": {
+        "headline": 0.9046,
+        "specialist": 0.9388,
+        "outside": 0.024
+      },
+      "current_affairs_fan": {
+        "headline": 0.9916,
+        "specialist": 0.7619,
+        "outside": 0.02
+      }
+    },
+    "after": {
+      "sports_fan": {
+        "headline": 0.9587,
+        "specialist": 0.9608,
+        "outside": 0.0995
+      },
+      "entertainment_fan": {
+        "headline": 0.923,
+        "specialist": 0.9559,
+        "outside": 0.0161
+      },
+      "current_affairs_fan": {
+        "headline": 0.9944,
+        "specialist": 0.8067,
+        "outside": 0.0138
+      }
+    },
+    "gave_up": []
+  }
+]

@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "##RISHABH",
+    "Z#E######",
+    "E#C#C###T",
+    "ARORA###A",
+    "L#R#PAYTM",
+    "A#D#T###I",
+    "N#S#A###L",
+    "D###I####",
+    "##BANK###"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "RISHABH",
+      "clue": "Aakash Chopra defended ___ Pant’s batting approach",
+      "topic": "sports",
+      "source": {
+        "title": "‘All of us will get out’: Aakash Chopra on Rishabh Pant’s approach",
+        "url": "https://indianexpress.com/article/sports/cricket/r-ashwin-aakash-chopra-disagree-rishabh-pant-test-batting-approach-11028461/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "RECORDS",
+      "clue": "Zoho reported a breach of customer billing ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Zoho says hackers accessed customer contact details and billing records in cyber attack",
+        "url": "https://indianexpress.com/article/technology/tech-news-technology/zoho-data-breach-hackers-customer-records-11027843/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "ZEALAND",
+      "clue": "Lyon missed selection for the New ___ series",
+      "topic": "sports",
+      "source": {
+        "title": "Australia head coach McDonald stresses Nathan Lyon will be on India tour",
+        "url": "https://indianexpress.com/article/sports/cricket/steve-smith-nathan-lyon-india-vs-australia-bgt-2027-plans-11027845/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "CAPTAIN",
+      "clue": "Agarkar credited Gill’s ODI record for his promotion to ___",
+      "topic": "sports",
+      "source": {
+        "title": "Agarkar gives a peek into how Gill became India’s ODI captain: ‘Numbers tell you the story’",
+        "url": "https://indianexpress.com/article/sports/cricket/shubman-gill-india-odi-captain-ajit-agarkar-numbers-runs-11028418/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "TAMIL",
+      "clue": "Prem Kumar directed the ___ thriller Asareeri",
+      "topic": "entertainment",
+      "source": {
+        "title": "Fahadh Faasil, C Prem Kumar’s Asareeri postponed; makers explain decision",
+        "url": "https://indianexpress.com/article/entertainment/tamil/fahadh-faasil-and-c-premkumar-film-asareeri-postponed-11028028/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "ARORA",
+      "clue": "Malaika ___ picked Arjun Kapoor as the most consistent Koffee guest",
+      "topic": "entertainment",
+      "source": {
+        "title": "Malaika Arora names ex Arjun Kapoor as the ‘most consistent’ guest on Koffee With Karan",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/malaika-arora-names-ex-arjun-kapoor-as-the-most-consistent-guest-on-koffee-with-karan-11028448/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 5,
+      "answer": "PAYTM",
+      "clue": "___ ranked third behind PhonePe and Google Pay",
+      "topic": "current_affairs",
+      "source": {
+        "title": "PhonePe, Google Pay get more time as NPCI defers 30% cap on UPI market share to Dec 2027",
+        "url": "https://indianexpress.com/article/business/phonepe-google-pay-get-more-time-as-npci-defers-30-cap-on-upi-market-share-to-dec-2027-11028788/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "BANK",
+      "clue": "ICICI ___ denied a cyberattack after its app went down",
+      "topic": "current_affairs",
+      "source": {
+        "title": "ICICI Bank site, app down, bank dismisses claims of cyberattack",
+        "url": "https://indianexpress.com/article/business/icici-bank-site-mobile-app-down-outage-cyberattacks-banks-11028503/",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "ARORA"
+        },
+        {
+          "word": "1A",
+          "guess": "RISHABH"
+        },
+        {
+          "word": "1D",
+          "guess": "RECORDS"
+        },
+        {
+          "word": "3D",
+          "guess": "CAPTAIN"
+        },
+        {
+          "word": "7A",
+          "guess": "BANK"
+        },
+        {
+          "word": "2D",
+          "guess": "ZEALAND"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "ARORA"
+        },
+        {
+          "word": "1A",
+          "guess": "RISHABH"
+        },
+        {
+          "word": "1D",
+          "guess": "RECORDS"
+        },
+        {
+          "word": "7A",
+          "guess": "BANK"
+        },
+        {
+          "word": "3D",
+          "guess": "CAPTAIN"
+        },
+        {
+          "word": "4D",
+          "guess": "DELAY"
+        },
+        {
+          "word": "6A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "5A",
+          "guess": "ARORA"
+        },
+        {
+          "word": "1A",
+          "guess": "RISHABH"
+        },
+        {
+          "word": "1D",
+          "guess": "RECORDS"
+        },
+        {
+          "word": "7A",
+          "guess": "BANK"
+        },
+        {
+          "word": "3D",
+          "guess": "CAPTAIN"
+        },
+        {
+          "word": "6A",
+          "guess": "PARTY"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

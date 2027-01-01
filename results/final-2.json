@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-29",
+  "grid": [
+    "V#N######",
+    "E#O#DHOOM",
+    "N#E#####A",
+    "KOLKATA#X",
+    "A##A####W",
+    "T##MODULE",
+    "E##B####L",
+    "S##L####L",
+    "H#EETHA##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "VENKATESH",
+      "clue": "Pranav ___ is the new world rapid chess champion",
+      "topic": "sports",
+      "source": {
+        "title": "Pranav Venkatesh: the making of India’s new World Rapid chess champion",
+        "url": "https://indianexpress.com/article/sports/chess/pranav-venkatesh-the-making-of-indias-new-world-rapid-chess-champion-11026030/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "NOEL",
+      "clue": "The January meeting could help chairman ___ Tata resolve the dispute",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tata Trusts row: Charity Commissioner relaxes curbs on SRTT, allows meeting to appoint 3 new trustees",
+        "url": "https://indianexpress.com/article/business/tata-trusts-governance-dispute-noel-tata-11026005/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "DHOOM",
+      "clue": "Abraham filmed ___ around the same time as Deepa Mehta’s Water",
+      "topic": "entertainment",
+      "source": {
+        "title": "John Abraham says he drives a basic car: ‘I am my own driver, manager, bodyguard’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/john-abraham-says-he-drives-a-basic-car-i-am-my-own-driver-manager-bodyguard-11025109/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "MAXWELL",
+      "clue": "Jim ___ plans to retire after the Sydney Test",
+      "topic": "sports",
+      "source": {
+        "title": "Voice of Australian summer, Jim Maxwell, to retire after Sydney Test",
+        "url": "https://indianexpress.com/article/sports/cricket/jim-maxwell-retirement-commentator-sydney-test-voice-australia-11025270/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "KOLKATA",
+      "clue": "Host of the eighth edition of Tata Steel Chess India",
+      "topic": "sports",
+      "source": {
+        "title": "Tata Steel Chess India earns place in FIDE Circuit 2026–27",
+        "url": "https://indianexpress.com/article/sports/chess/tata-steel-chess-india-fide-circuit-2026-27-viswanathan-anand-11026086/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "KAMBLE",
+      "clue": "Sayli ___ Patil and Ashish Kulkarni won Indian Idol Legends Return",
+      "topic": "entertainment",
+      "source": {
+        "title": "Indian Idol Legends Return winners Sayli Kamble Patil and Ashish Kulkarni: ‘Planning a world tour now’",
+        "url": "https://indianexpress.com/article/entertainment/television/indian-idol-legends-winners-sayli-kamble-patil-and-ashish-kulkarni-future-plans-11025477/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 6,
+      "col": 4,
+      "answer": "MODULE",
+      "clue": "The Gaganyaan orbital ___ passed environmental tests",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Orbital Module of Gaganyaan-1 clears environmental tests",
+        "url": "https://indianexpress.com/article/india/isro-gaganyaan-1-mission-orbital-module-tests-11024797/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "EETHA",
+      "clue": "Padmini Kolhapure praised her niece Shraddha Kapoor in ___",
+      "topic": "entertainment",
+      "source": {
+        "title": "Padmini Kolhapure, Nora Fathehi praise Shraddha Kapoor’s Eetha: ‘You have outdone yourself’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/padmini-kolhapure-and-nora-fathehi-praise-shraddha-kapoor-film-eetha-11025731/",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "KAMBLE"
+        },
+        {
+          "word": "1D",
+          "guess": "VENKATESH"
+        },
+        {
+          "word": "7A",
+          "guess": "MODULE"
+        },
+        {
+          "word": "4D",
+          "guess": "MAXWELL"
+        },
+        {
+          "word": "5A",
+          "guess": "KOLKATA"
+        },
+        {
+          "word": "8A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "3A",
+          "guess": "SHYAM"
+        },
+        {
+          "word": "2D",
+          "guess": "PAUL"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "KAMBLE"
+        },
+        {
+          "word": "8A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "1D",
+          "guess": "VENKATESH"
+        },
+        {
+          "word": "7A",
+          "guess": "MODULE"
+        },
+        {
+          "word": "4D",
+          "guess": "MAXWELL"
+        },
+        {
+          "word": "3A",
+          "guess": "DHOOM"
+        },
+        {
+          "word": "2D",
+          "guess": "SRTT"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6D",
+          "guess": "KAMBLE"
+        },
+        {
+          "word": "7A",
+          "guess": "MODULE"
+        },
+        {
+          "word": "1D",
+          "guess": "VENKATESH"
+        },
+        {
+          "word": "4D",
+          "guess": "MAXWELL"
+        },
+        {
+          "word": "8A",
+          "guess": "EETHA"
+        },
+        {
+          "word": "2D",
+          "guess": "NOEL"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}

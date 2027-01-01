@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-28",
+  "grid": [
+    "##A######",
+    "##UNITED#",
+    "##S######",
+    "FUTURE##D",
+    "##R#A###H",
+    "##A#PANNU",
+    "##L#I###P",
+    "##I#DELHI",
+    "KHAN####A"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "AUSTRALIA",
+      "clue": "New Zealand led ___ by 118 after Blundell’s century",
+      "topic": "sports",
+      "source": {
+        "title": "Tom Blundell holds up the unwashed 2019 towel after his MCG hundred",
+        "url": "https://indianexpress.com/article/sports/cricket/tom-blundell-mcg-hundred-unwashed-towel-new-zealand-australia-11023894/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "UNITED",
+      "clue": "Neville wants Rashford to leave Manchester ___",
+      "topic": "sports",
+      "source": {
+        "title": "‘Get him out’: Neville calls Rashford’s Man United stay a ‘marriage of convenience that ended’",
+        "url": "https://indianexpress.com/article/sports/football/gary-neville-marcus-rashford-marriage-of-convenience-man-united-11023797/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "FUTURE",
+      "clue": "Geoffrey Hinton warned of a bleak ___ if AI risks go unchecked",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI takeover in 2027? Geoffrey Hinton warns of ‘very bleak future’ if risks go unchecked",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/ai-takeover-2027-geoffrey-hinton-bleak-future-11024243/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "RAPID",
+      "clue": "Pranav followed in the footsteps of ___ champion Viswanathan Anand",
+      "topic": "sports",
+      "source": {
+        "title": "Miracle of Istanbul: 45th seed Pranav beats Pragg, ends Magnus Carlsen’s reign to become World Rapid Champion",
+        "url": "https://indianexpress.com/article/sports/chess/pranav-praggnanandhaa-magnus-carlsen-world-rapid-champion-11024700/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "DHUPIA",
+      "clue": "Neha ___ joined the Koffee jury",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Best Koffee episode was with Kangana Ranaut’: Karan Johar reacts to Rannvijay’s choice",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/best-koffee-episode-was-with-kangana-ranaut-karan-johar-reacts-to-rannvijays-choice-11024053/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 6,
+      "col": 5,
+      "answer": "PANNU",
+      "clue": "Sakshi Tanwar and Taapsee ___ hunt a killer in Baawri",
+      "topic": "entertainment",
+      "source": {
+        "title": "Baawri trailer: Saas-bahu Sakshi Tanwar, Taapsee Pannu are on trail of a serial killer",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/baawri-trailer-saas-bahu-sakshi-tanwar-taapsee-pannu-are-on-trail-of-a-serial-killer-11023817/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "DELHI",
+      "clue": "The first flight back into Srinagar came from New ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Srinagar airport welcomes first arrival in three days as snow paralyses Kashmir",
+        "url": "https://indianexpress.com/article/india/srinagar-airport-signals-flight-resumption-snowfall-batters-kashmir-dead-11023885/",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "KHAN",
+      "clue": "Salman ___’s Maatrubhumi took Rs 55 crore",
+      "topic": "entertainment",
+      "source": {
+        "title": "Apoorva Lakhia reacts to Salman Khan-starrer Maatrubhumi’s dismal Rs 55 crore box office haul",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/apoorva-lakhia-reacts-to-rs-55-crore-bombing-of-salman-khan-film-maatrubhumi-11024376/",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "FUTURE"
+        },
+        {
+          "word": "6A",
+          "guess": "PANNU"
+        },
+        {
+          "word": "4D",
+          "guess": "RAPID"
+        },
+        {
+          "word": "8A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "2A",
+          "guess": "UNITED"
+        },
+        {
+          "word": "1D",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "FUTURE"
+        },
+        {
+          "word": "6A",
+          "guess": "PANNU"
+        },
+        {
+          "word": "8A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "4D",
+          "guess": "RAPID"
+        },
+        {
+          "word": "5D",
+          "guess": "DHUPIA"
+        },
+        {
+          "word": "2A",
+          "guess": "UNITED"
+        },
+        {
+          "word": "7A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "FUTURE"
+        },
+        {
+          "word": "6A",
+          "guess": "PANNU"
+        },
+        {
+          "word": "8A",
+          "guess": "KHAN"
+        },
+        {
+          "word": "4D",
+          "guess": "RAPID"
+        },
+        {
+          "word": "2A",
+          "guess": "UNITED"
+        },
+        {
+          "word": "7A",
+          "guess": "DELHI"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
