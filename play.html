@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crosswords | The Daily Eight</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f9f7f0;color:#193237;max-width:980px;margin:36px auto 60px;padding:0 22px;font:16px Georgia,serif}
+header,nav,.actions{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+header{border-top:4px solid;padding:12px 0;border-bottom:1px solid}
+h1{font-size:clamp(32px,6vw,54px);letter-spacing:-.04em;margin:0}
+small,h2,button,label,select,output{font:600 13px system-ui,sans-serif}
+small,h2{letter-spacing:1.6px;text-transform:uppercase;color:#00675f}
+h2{border-bottom:1px solid #9baaa3;padding-bottom:7px;margin:0 0 7px}
+nav{padding:18px 0}button,select,label{border:1px solid #99a9a5;color:inherit;background:none;border-radius:4px;padding:9px 12px;cursor:pointer}
+button:hover,label:hover{background:#deebe5}button:focus-visible,label:focus-within{outline:2px solid #00756b}
+main{display:grid;grid-template-columns:1.08fr 1fr;gap:6%;align-items:start}
+#board{display:grid;grid-template-columns:repeat(9,1fr);gap:1px;background:#193237;border:3px solid #193237;aspect-ratio:1}
+.cell{position:relative;background:#fffefa;min-width:0}
+.cell b{position:absolute;font:600 clamp(8px,1vw,11px) sans-serif;top:2px;left:3px;pointer-events:none}
+.cell input{width:100%;height:100%;padding:5px 0 0;text-align:center;position:absolute;border:none;outline:none;color:inherit;background:none;font:bold clamp(16px,4vw,27px) Georgia}
+.cell.active{background:#bce4dc}.cell:focus-within{background:#fdd179}.cell.error{color:#b31e38;background:#ffdcd9}
+#clues button{text-align:left;display:grid;width:100%;grid-template-columns:30px 1fr;gap:4px;font:17px/1.34 Georgia,serif;padding:8px;border:0}
+#clues strong{font:700 14px/1.65 system-ui}
+#clues button.active{background:#c8e7e0}
+section{margin-bottom:20px}
+.actions{margin:14px 0;justify-content:flex-start}
+#check{background:#00675f;color:white;border-color:#00675f}
+output{display:block;min-height:30px;color:#00675f}
+p{line-height:1.5;color:#496269;font-size:15px}
+a{color:#00675f}li{padding:5px 0}summary{cursor:pointer}label input{position:absolute;width:1px;opacity:0}
+@media(max-width:740px){main{grid-template-columns:1fr;gap:10px}body{margin:16px auto;padding:0 14px}#board{max-width:460px;margin:auto}p{margin:4px 0}}
+</style>
+<header><h1>The Daily Eight</h1><small>News crossword</small></header>
+<nav><select aria-label="Puzzle date" id="dates"></select><label>Open puzzle JSON<input type="file" id="load" accept=".json"></label></nav>
+<main>
+<div><div id="board"></div>
+<div class="actions"><button id="check">Check</button><button id="reveal">Reveal word</button><button id="reset">Clear grid</button></div>
+<output aria-live="polite"></output>
+<p>Select a clue or a square. Tap a crossing twice to switch direction. Use the arrow keys to move.</p>
+</div>
+<div id="clues"></div>
+</main>
+<details><summary>Read the stories (contains spoilers)</summary><ol></ol></details>
+<script id="issues" type="application/json">[{"puzzle_id": "final-1", "news_date": "2026-12-28", "grid": ["##A######", "##UNITED#", "##S######", "FUTURE##D", "##R#A###H", "##A#PANNU", "##L#I###P", "##I#DELHI", "KHAN####A"], "words": [{"id": "1D", "direction": "down", "row": 1, "col": 3, "answer": "AUSTRALIA", "clue": "New Zealand led ___ by 118 after Blundell’s century", "topic": "sports", "source": {"title": "Tom Blundell holds up the unwashed 2019 towel after his MCG hundred", "url": "https://indianexpress.com/article/sports/cricket/tom-blundell-mcg-hundred-unwashed-towel-new-zealand-australia-11023894/", "published_date": "2026-12-28"}}, {"id": "2A", "direction": "across", "row": 2, "col": 3, "answer": "UNITED", "clue": "Neville wants Rashford to leave Manchester ___", "topic": "sports", "source": {"title": "‘Get him out’: Neville calls Rashford’s Man United stay a ‘marriage of convenience that ended’", "url": "https://indianexpress.com/article/sports/football/gary-neville-marcus-rashford-marriage-of-convenience-man-united-11023797/", "published_date": "2026-12-28"}}, {"id": "3A", "direction": "across", "row": 4, "col": 1, "answer": "FUTURE", "clue": "Geoffrey Hinton warned of a bleak ___ if AI risks go unchecked", "topic": "current_affairs", "source": {"title": "AI takeover in 2027? Geoffrey Hinton warns of ‘very bleak future’ if risks go unchecked", "url": "https://indianexpress.com/article/technology/artificial-intelligence/ai-takeover-2027-geoffrey-hinton-bleak-future-11024243/", "published_date": "2026-12-28"}}, {"id": "4D", "direction": "down", "row": 4, "col": 5, "answer": "RAPID", "clue": "Pranav followed in the footsteps of ___ champion Viswanathan Anand", "topic": "sports", "source": {"title": "Miracle of Istanbul: 45th seed Pranav beats Pragg, ends Magnus Carlsen’s reign to become World Rapid Champion", "url": "https://indianexpress.com/article/sports/chess/pranav-praggnanandhaa-magnus-carlsen-world-rapid-champion-11024700/", "published_date": "2026-12-28"}}, {"id": "5D", "direction": "down", "row": 4, "col": 9, "answer": "DHUPIA", "clue": "Neha ___ joined the Koffee jury", "topic": "entertainment", "source": {"title": "‘Best Koffee episode was with Kangana Ranaut’: Karan Johar reacts to Rannvijay’s choice", "url": "https://indianexpress.com/article/entertainment/bollywood/best-koffee-episode-was-with-kangana-ranaut-karan-johar-reacts-to-rannvijays-choice-11024053/", "published_date": "2026-12-28"}}, {"id": "6A", "direction": "across", "row": 6, "col": 5, "answer": "PANNU", "clue": "Sakshi Tanwar and Taapsee ___ hunt a killer in Baawri", "topic": "entertainment", "source": {"title": "Baawri trailer: Saas-bahu Sakshi Tanwar, Taapsee Pannu are on trail of a serial killer", "url": "https://indianexpress.com/article/entertainment/bollywood/baawri-trailer-saas-bahu-sakshi-tanwar-taapsee-pannu-are-on-trail-of-a-serial-killer-11023817/", "published_date": "2026-12-28"}}, {"id": "7A", "direction": "across", "row": 8, "col": 5, "answer": "DELHI", "clue": "The first flight back into Srinagar came from New ___", "topic": "current_affairs", "source": {"title": "Srinagar airport welcomes first arrival in three days as snow paralyses Kashmir", "url": "https://indianexpress.com/article/india/srinagar-airport-signals-flight-resumption-snowfall-batters-kashmir-dead-11023885/", "published_date": "2026-12-28"}}, {"id": "8A", "direction": "across", "row": 9, "col": 1, "answer": "KHAN", "clue": "Salman ___’s Maatrubhumi took Rs 55 crore", "topic": "entertainment", "source": {"title": "Apoorva Lakhia reacts to Salman Khan-starrer Maatrubhumi’s dismal Rs 55 crore box office haul", "url": "https://indianexpress.com/article/entertainment/bollywood/apoorva-lakhia-reacts-to-rs-55-crore-bombing-of-salman-khan-film-maatrubhumi-11024376/", "published_date": "2026-12-28"}}]}, {"puzzle_id": "final-2", "news_date": "2026-12-29", "grid": ["V#N######", "E#O#DHOOM", "N#E#####A", "KOLKATA#X", "A##A####W", "T##MODULE", "E##B####L", "S##L####L", "H#EETHA##"], "words": [{"id": "1D", "direction": "down", "row": 1, "col": 1, "answer": "VENKATESH", "clue": "Pranav ___ is the new world rapid chess champion", "topic": "sports", "source": {"title": "Pranav Venkatesh: the making of India’s new World Rapid chess champion", "url": "https://indianexpress.com/article/sports/chess/pranav-venkatesh-the-making-of-indias-new-world-rapid-chess-champion-11026030/", "published_date": "2026-12-29"}}, {"id": "2D", "direction": "down", "row": 1, "col": 3, "answer": "NOEL", "clue": "The January meeting could help chairman ___ Tata resolve the dispute", "topic": "current_affairs", "source": {"title": "Tata Trusts row: Charity Commissioner relaxes curbs on SRTT, allows meeting to appoint 3 new trustees", "url": "https://indianexpress.com/article/business/tata-trusts-governance-dispute-noel-tata-11026005/", "published_date": "2026-12-29"}}, {"id": "3A", "direction": "across", "row": 2, "col": 5, "answer": "DHOOM", "clue": "Abraham filmed ___ around the same time as Deepa Mehta’s Water", "topic": "entertainment", "source": {"title": "John Abraham says he drives a basic car: ‘I am my own driver, manager, bodyguard’", "url": "https://indianexpress.com/article/entertainment/bollywood/john-abraham-says-he-drives-a-basic-car-i-am-my-own-driver-manager-bodyguard-11025109/", "published_date": "2026-12-29"}}, {"id": "4D", "direction": "down", "row": 2, "col": 9, "answer": "MAXWELL", "clue": "Jim ___ plans to retire after the Sydney Test", "topic": "sports", "source": {"title": "Voice of Australian summer, Jim Maxwell, to retire after Sydney Test", "url": "https://indianexpress.com/article/sports/cricket/jim-maxwell-retirement-commentator-sydney-test-voice-australia-11025270/", "published_date": "2026-12-29"}}, {"id": "5A", "direction": "across", "row": 4, "col": 1, "answer": "KOLKATA", "clue": "Host of the eighth edition of Tata Steel Chess India", "topic": "sports", "source": {"title": "Tata Steel Chess India earns place in FIDE Circuit 2026–27", "url": "https://indianexpress.com/article/sports/chess/tata-steel-chess-india-fide-circuit-2026-27-viswanathan-anand-11026086/", "published_date": "2026-12-29"}}, {"id": "6D", "direction": "down", "row": 4, "col": 4, "answer": "KAMBLE", "clue": "Sayli ___ Patil and Ashish Kulkarni won Indian Idol Legends Return", "topic": "entertainment", "source": {"title": "Indian Idol Legends Return winners Sayli Kamble Patil and Ashish Kulkarni: ‘Planning a world tour now’", "url": "https://indianexpress.com/article/entertainment/television/indian-idol-legends-winners-sayli-kamble-patil-and-ashish-kulkarni-future-plans-11025477/", "published_date": "2026-12-29"}}, {"id": "7A", "direction": "across", "row": 6, "col": 4, "answer": "MODULE", "clue": "The Gaganyaan orbital ___ passed environmental tests", "topic": "current_affairs", "source": {"title": "Orbital Module of Gaganyaan-1 clears environmental tests", "url": "https://indianexpress.com/article/india/isro-gaganyaan-1-mission-orbital-module-tests-11024797/", "published_date": "2026-12-29"}}, {"id": "8A", "direction": "across", "row": 9, "col": 3, "answer": "EETHA", "clue": "Padmini Kolhapure praised her niece Shraddha Kapoor in ___", "topic": "entertainment", "source": {"title": "Padmini Kolhapure, Nora Fathehi praise Shraddha Kapoor’s Eetha: ‘You have outdone yourself’", "url": "https://indianexpress.com/article/entertainment/bollywood/padmini-kolhapure-and-nora-fathehi-praise-shraddha-kapoor-film-eetha-11025731/", "published_date": "2026-12-29"}}]}, {"puzzle_id": "final-3", "news_date": "2026-12-31", "grid": ["##RISHABH", "Z#E######", "E#C#C###T", "ARORA###A", "L#R#PAYTM", "A#D#T###I", "N#S#A###L", "D###I####", "##BANK###"], "words": [{"id": "1A", "direction": "across", "row": 1, "col": 3, "answer": "RISHABH", "clue": "Aakash Chopra defended ___ Pant’s batting approach", "topic": "sports", "source": {"title": "‘All of us will get out’: Aakash Chopra on Rishabh Pant’s approach", "url": "https://indianexpress.com/article/sports/cricket/r-ashwin-aakash-chopra-disagree-rishabh-pant-test-batting-approach-11028461/", "published_date": "2026-12-31"}}, {"id": "1D", "direction": "down", "row": 1, "col": 3, "answer": "RECORDS", "clue": "Zoho reported a breach of customer billing ___", "topic": "current_affairs", "source": {"title": "Zoho says hackers accessed customer contact details and billing records in cyber attack", "url": "https://indianexpress.com/article/technology/tech-news-technology/zoho-data-breach-hackers-customer-records-11027843/", "published_date": "2026-12-31"}}, {"id": "2D", "direction": "down", "row": 2, "col": 1, "answer": "ZEALAND", "clue": "Lyon missed selection for the New ___ series", "topic": "sports", "source": {"title": "Australia head coach McDonald stresses Nathan Lyon will be on India tour", "url": "https://indianexpress.com/article/sports/cricket/steve-smith-nathan-lyon-india-vs-australia-bgt-2027-plans-11027845/", "published_date": "2026-12-31"}}, {"id": "3D", "direction": "down", "row": 3, "col": 5, "answer": "CAPTAIN", "clue": "Agarkar credited Gill’s ODI record for his promotion to ___", "topic": "sports", "source": {"title": "Agarkar gives a peek into how Gill became India’s ODI captain: ‘Numbers tell you the story’", "url": "https://indianexpress.com/article/sports/cricket/shubman-gill-india-odi-captain-ajit-agarkar-numbers-runs-11028418/", "published_date": "2026-12-31"}}, {"id": "4D", "direction": "down", "row": 3, "col": 9, "answer": "TAMIL", "clue": "Prem Kumar directed the ___ thriller Asareeri", "topic": "entertainment", "source": {"title": "Fahadh Faasil, C Prem Kumar’s Asareeri postponed; makers explain decision", "url": "https://indianexpress.com/article/entertainment/tamil/fahadh-faasil-and-c-premkumar-film-asareeri-postponed-11028028/", "published_date": "2026-12-31"}}, {"id": "5A", "direction": "across", "row": 4, "col": 1, "answer": "ARORA", "clue": "Malaika ___ picked Arjun Kapoor as the most consistent Koffee guest", "topic": "entertainment", "source": {"title": "Malaika Arora names ex Arjun Kapoor as the ‘most consistent’ guest on Koffee With Karan", "url": "https://indianexpress.com/article/entertainment/bollywood/malaika-arora-names-ex-arjun-kapoor-as-the-most-consistent-guest-on-koffee-with-karan-11028448/", "published_date": "2026-12-31"}}, {"id": "6A", "direction": "across", "row": 5, "col": 5, "answer": "PAYTM", "clue": "___ ranked third behind PhonePe and Google Pay", "topic": "current_affairs", "source": {"title": "PhonePe, Google Pay get more time as NPCI defers 30% cap on UPI market share to Dec 2027", "url": "https://indianexpress.com/article/business/phonepe-google-pay-get-more-time-as-npci-defers-30-cap-on-upi-market-share-to-dec-2027-11028788/", "published_date": "2026-12-31"}}, {"id": "7A", "direction": "across", "row": 9, "col": 3, "answer": "BANK", "clue": "ICICI ___ denied a cyberattack after its app went down", "topic": "current_affairs", "source": {"title": "ICICI Bank site, app down, bank dismisses claims of cyberattack", "url": "https://indianexpress.com/article/business/icici-bank-site-mobile-app-down-outage-cyberattacks-banks-11028503/", "published_date": "2026-12-31"}}]}]</script>
+<script>
+const $ = s => document.querySelector(s)
+const issues = JSON.parse($('#issues').textContent)
+let cells, words, current, puzzle
+function add(tag,parent,content='') {
+  const e=document.createElement(tag)
+  e.textContent=content
+  parent.append(e)
+  return e
+}
+function select(w, index=w.path[0]) {
+  current=w
+  for(const item of words) item.btn.classList.toggle('active',item===w)
+  cells.forEach((c,i)=>c?.parentElement.classList.toggle('active',w.path.includes(i)))
+  cells[index].focus()
+}
+function move(i,n){
+  const j=current.path[current.path.indexOf(i)+n]
+  if(j!==undefined) select(current,j)
+}
+function populate(p){
+  puzzle=p
+  $('#board').replaceChildren()
+  $('#clues').replaceChildren()
+  $('ol').replaceChildren()
+  $('details').open=false
+  $('output').textContent=''
+  words=p.words.map(w=>({...w,path:Array.from(w.answer,(_,j)=>
+      (w.row-1)*9+w.col-1+j*(w.direction==='across'?1:9))}))
+  cells=Array.from(p.grid.join(''),(answer,i)=>{
+    const box=add('div',$('#board'))
+    if(answer==='#') return null
+    box.className='cell'
+    const choices=words.filter(w=>w.path.includes(i))
+    const start=choices.find(w=>w.path[0]===i)
+    if(start) add('b',box,start.id.slice(0,-1))
+    const input=add('input',box)
+    input.setAttribute('aria-label','Row '+(1+Math.floor(i/9))+', column '+(i%9+1))
+    input.autocomplete='off'
+    input.onpointerdown=e=>{
+      e.preventDefault()
+      const repeat=document.activeElement===input
+      const w=repeat?choices.find(x=>x!==current):choices.find(x=>x===current)
+      select(w||choices[0],i)
+    }
+    input.onfocus=()=>{if(!current?.path.includes(i)) select(choices[0],i)}
+    input.oninput=()=>{
+      input.value=input.value.toUpperCase().replace(/[^A-Z]/g,'').slice(-1)
+      box.classList.remove('error')
+      $('output').textContent=''
+      if(input.value) move(i,1)
+    }
+    input.onkeydown=e=>{
+      if(e.key==='Backspace' && !input.value){e.preventDefault();move(i,-1)}
+      if(/^[a-z]$/i.test(e.key) && !e.ctrlKey && !e.metaKey) input.select()
+      const step={ArrowLeft:-1,ArrowRight:1,ArrowDown:9,ArrowUp:-9}[e.key]
+      if(step){e.preventDefault();const w=choices.find(x=>x.direction===(Math.abs(step)===9?'down':'across'));if(w){select(w,i);move(i,Math.sign(step))}}
+    }
+    return input
+  })
+  for(const dir of ['across','down']){
+    const section=add('section',$('#clues'))
+    add('h2',section,dir)
+    for(const w of words.filter(w=>w.direction===dir)){
+      w.btn=add('button',section)
+      add('strong',w.btn,w.id)
+      add('span',w.btn,w.clue+' ('+w.answer.length+')')
+      w.btn.onclick=()=>select(w)
+      const link=add('a',add('li',$('ol')),w.source.title)
+      if(w.source.url.startsWith('https://')) link.href=w.source.url
+      link.target='_blank'
+      link.rel='noopener noreferrer'
+    }
+  }
+  select(words[0])
+}
+$('#check').onclick=()=>{
+  const key=puzzle.grid.join('')
+  cells.forEach((c,i)=>{if(c)c.parentElement.classList.toggle('error',!!c.value&&c.value!==key[i])})
+  const n=words.filter(w=>w.path.every(i=>cells[i].value===key[i])).length
+  $('output').textContent=n===8?'All eight solved!':n+' of 8 correct. Incorrect letters are marked in red.'
+}
+$('#reset').onclick=()=>populate(puzzle)
+$('#reveal').onclick=()=>{
+  current.path.forEach((i,j)=>{cells[i].value=current.answer[j];cells[i].parentElement.classList.remove('error')})
+  $('output').textContent=current.id+' revealed.'
+}
+function chooseDate(i){
+  $('#dates').value=String(i)
+  populate(issues[i])
+}
+function register(p){
+  add('option',$('#dates'),p.news_date+'  ·  '+p.puzzle_id).value=issues.indexOf(p)
+}
+$('#dates').onchange=e=>chooseDate(+e.target.value)
+$('#load').onchange=async e=>{
+  if(!e.target.files.length)return
+  try{
+    const p=JSON.parse(await e.target.files[0].text())
+    if(p.grid.length!==9||p.words.length!==8)throw Error()
+    issues.push(p);register(p);chooseDate(issues.length-1)
+  }catch{$('output').textContent='Please open a valid puzzle JSON file.'}
+}
+issues.forEach(register)
+if(issues.length)chooseDate(0)
+</script>
+</html>
