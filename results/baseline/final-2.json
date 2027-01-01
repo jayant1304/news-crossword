@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-29",
+  "grid": [
+    "####W##D#",
+    "###FINCH#",
+    "####N##O#",
+    "I#S#D##O#",
+    "SAYLI##M#",
+    "L#D#E####",
+    "A#N#STEEL",
+    "NOEL#####",
+    "D#Y######"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "WINDIES",
+      "clue": "Jersey hopes to beat the ___ in qualifying",
+      "topic": "sports",
+      "source": {
+        "title": "Jersey – the smallest country trying to qualify for the 2027 Cricket World Cup",
+        "url": "https://indianexpress.com/article/sports/cricket/jersey-qualify-icc-world-cup-qualifier-odi-status-island-nation-11025278/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "DHOOM",
+      "clue": "Abraham filmed ___ around the same time as Deepa Mehta’s Water",
+      "topic": "entertainment",
+      "source": {
+        "title": "John Abraham says he drives a basic car: ‘I am my own driver, manager, bodyguard’",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/john-abraham-says-he-drives-a-basic-car-i-am-my-own-driver-manager-bodyguard-11025109/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "FINCH",
+      "clue": "The Claude test targeting fake accounts was called Umber ___",
+      "topic": "current_affairs",
+      "source": {
+        "title": "How Anthropic secretly inspected Claude users’ devices, and why it disabled the tool",
+        "url": "https://indianexpress.com/article/technology/artificial-intelligence/what-is-anthropic-umber-finch-experiment-claude-user-privacy-11025282/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 1,
+      "answer": "ISLAND",
+      "clue": "Archana’s son bought a home on Madh ___ in Mumbai",
+      "topic": "entertainment",
+      "source": {
+        "title": "Archana Puran Singh’s son Ayushmaan buys 3-BHK at 27 with YouTube, Instagram earnings",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/archana-puran-singh-son-ayushmaan-buys-3-bhk-at-27-with-youtube-instagram-earnings-home-tour-11025346/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "SYDNEY",
+      "clue": "Jim Maxwell plans to retire after the ___ Test",
+      "topic": "sports",
+      "source": {
+        "title": "Voice of Australian summer, Jim Maxwell, to retire after Sydney Test",
+        "url": "https://indianexpress.com/article/sports/cricket/jim-maxwell-retirement-commentator-sydney-test-voice-australia-11025270/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "SAYLI",
+      "clue": "___ Kamble Patil and Ashish Kulkarni won Indian Idol Legends Return",
+      "topic": "entertainment",
+      "source": {
+        "title": "Indian Idol Legends Return winners Sayli Kamble Patil and Ashish Kulkarni: ‘Planning a world tour now’",
+        "url": "https://indianexpress.com/article/entertainment/television/indian-idol-legends-winners-sayli-kamble-patil-and-ashish-kulkarni-future-plans-11025477/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "STEEL",
+      "clue": "Tata ___ Chess India joined the FIDE circuit",
+      "topic": "sports",
+      "source": {
+        "title": "Tata Steel Chess India earns place in FIDE Circuit 2026–27",
+        "url": "https://indianexpress.com/article/sports/chess/tata-steel-chess-india-fide-circuit-2026-27-viswanathan-anand-11026086/",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "NOEL",
+      "clue": "The January meeting could help chairman ___ Tata resolve the dispute",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Tata Trusts row: Charity Commissioner relaxes curbs on SRTT, allows meeting to appoint 3 new trustees",
+        "url": "https://indianexpress.com/article/business/tata-trusts-governance-dispute-noel-tata-11026005/",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SAYLI"
+        },
+        {
+          "word": "7A",
+          "guess": "STEEL"
+        },
+        {
+          "word": "5D",
+          "guess": "SYDNEY"
+        },
+        {
+          "word": "1D",
+          "guess": "WINDIES"
+        },
+        {
+          "word": "8A",
+          "guess": "OPEN"
+        },
+        {
+          "word": "4D",
+          "guess": "ISLAND"
+        },
+        {
+          "word": "2D",
+          "guess": "CHESS"
+        },
+        {
+          "word": "3A",
+          "guess": "MITCH"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SAYLI"
+        },
+        {
+          "word": "4D",
+          "guess": "ISLAND"
+        },
+        {
+          "word": "5D",
+          "guess": "SYDNEY"
+        },
+        {
+          "word": "7A",
+          "guess": "STEEL"
+        },
+        {
+          "word": "2D",
+          "guess": "BASIC"
+        },
+        {
+          "word": "3A",
+          "guess": "USERS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "6A",
+          "guess": "SAYLI"
+        },
+        {
+          "word": "7A",
+          "guess": "STEEL"
+        },
+        {
+          "word": "5D",
+          "guess": "SYDNEY"
+        },
+        {
+          "word": "8A",
+          "guess": "NOEL"
+        },
+        {
+          "word": "3A",
+          "guess": "FINCH"
+        },
+        {
+          "word": "4D",
+          "guess": "OSMANI"
+        },
+        {
+          "word": "2D",
+          "guess": "CHESS"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}

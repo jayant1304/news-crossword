@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-31",
+  "grid": [
+    "##P#A####",
+    "ZEALAND##",
+    "O#N#D####",
+    "H#T#H##A#",
+    "O##KARAN#",
+    "#B##A##D#",
+    "#ASAREERI",
+    "#N#####E#",
+    "#K#####W#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "PANT",
+      "clue": "Aakash Chopra defended Rishabh ___’s batting approach",
+      "topic": "sports",
+      "source": {
+        "title": "‘All of us will get out’: Aakash Chopra on Rishabh Pant’s approach",
+        "url": "https://indianexpress.com/article/sports/cricket/r-ashwin-aakash-chopra-disagree-rishabh-pant-test-batting-approach-11028461/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "AADHAAR",
+      "clue": "UIDAI extended the fee waiver for ___ email updates",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Aadhaar email update free till December 31, 2027: UIDAI extends fee waiver",
+        "url": "https://indianexpress.com/article/india/aadhaar-email-update-free-till-december-2027-uidai-11028482/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "ZEALAND",
+      "clue": "Lyon missed selection for the New ___ series",
+      "topic": "sports",
+      "source": {
+        "title": "Australia head coach McDonald stresses Nathan Lyon will be on India tour",
+        "url": "https://indianexpress.com/article/sports/cricket/steve-smith-nathan-lyon-india-vs-australia-bgt-2027-plans-11027845/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "ZOHO",
+      "clue": "___ reported a breach of customer billing records",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Zoho says hackers accessed customer contact details and billing records in cyber attack",
+        "url": "https://indianexpress.com/article/technology/tech-news-technology/zoho-data-breach-hackers-customer-records-11027843/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "ANDREW",
+      "clue": "___ McDonald hopes to take Smith to India",
+      "topic": "sports",
+      "source": {
+        "title": "Ahead of BGT in India, Australia coach urges Steve Smith to not end Test career: ‘A very good player of spin’",
+        "url": "https://indianexpress.com/article/sports/cricket/steve-smith-retirement-border-gavaskar-trophy-india-australia-test-11028107/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 4,
+      "answer": "KARAN",
+      "clue": "___ Johar hosted the Koffee episode with Malaika Arora",
+      "topic": "entertainment",
+      "source": {
+        "title": "Malaika Arora names ex Arjun Kapoor as the ‘most consistent’ guest on Koffee With Karan",
+        "url": "https://indianexpress.com/article/entertainment/bollywood/malaika-arora-names-ex-arjun-kapoor-as-the-most-consistent-guest-on-koffee-with-karan-11028448/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 2,
+      "answer": "BANK",
+      "clue": "ICICI ___ denied a cyberattack after its app went down",
+      "topic": "current_affairs",
+      "source": {
+        "title": "ICICI Bank site, app down, bank dismisses claims of cyberattack",
+        "url": "https://indianexpress.com/article/business/icici-bank-site-mobile-app-down-outage-cyberattacks-banks-11028503/",
+        "published_date": "2026-12-31"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "ASAREERI",
+      "clue": "Fahadh Faasil’s ___ lost its New Year release date",
+      "topic": "entertainment",
+      "source": {
+        "title": "Fahadh Faasil, C Prem Kumar’s Asareeri postponed; makers explain decision",
+        "url": "https://indianexpress.com/article/entertainment/tamil/fahadh-faasil-and-c-premkumar-film-asareeri-postponed-11028028/",
+        "published_date": "2026-12-31"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PANT"
+        },
+        {
+          "word": "2D",
+          "guess": "AADHAAR"
+        },
+        {
+          "word": "7A",
+          "guess": "ASAREERI"
+        },
+        {
+          "word": "6D",
+          "guess": "BANK"
+        },
+        {
+          "word": "4D",
+          "guess": "ANDREW"
+        },
+        {
+          "word": "5A",
+          "guess": "KARAN"
+        },
+        {
+          "word": "3D",
+          "guess": "ZOHO"
+        },
+        {
+          "word": "3A",
+          "guess": "ZEALAND"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "PANT"
+        },
+        {
+          "word": "5A",
+          "guess": "KARAN"
+        },
+        {
+          "word": "2D",
+          "guess": "AADHAAR"
+        },
+        {
+          "word": "7A",
+          "guess": "ASAREERI"
+        },
+        {
+          "word": "6D",
+          "guess": "BANK"
+        },
+        {
+          "word": "3D",
+          "guess": "ZOHO"
+        },
+        {
+          "word": "4D",
+          "guess": "ANURAG"
+        },
+        {
+          "word": "3A",
+          "guess": "ZEALAND"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "AADHAAR"
+        },
+        {
+          "word": "1D",
+          "guess": "PANT"
+        },
+        {
+          "word": "7A",
+          "guess": "ASAREERI"
+        },
+        {
+          "word": "6D",
+          "guess": "BANK"
+        },
+        {
+          "word": "3D",
+          "guess": "ZOHO"
+        },
+        {
+          "word": "5A",
+          "guess": "KARAN"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
