@@ -1,135 +1,135 @@
 [
   {
     "seed": 0,
-    "initial_in_band": 2,
-    "learned_in_band": 6,
-    "initial_distance": 11,
-    "learned_distance": 5
-  },
-  {
-    "seed": 1,
-    "initial_in_band": 6,
+    "initial_in_band": 5,
     "learned_in_band": 9,
-    "initial_distance": 4,
+    "initial_distance": 6,
     "learned_distance": 0
   },
   {
-    "seed": 2,
+    "seed": 1,
     "initial_in_band": 7,
-    "learned_in_band": 7,
-    "initial_distance": 3,
-    "learned_distance": 2
+    "learned_in_band": 8,
+    "initial_distance": 2,
+    "learned_distance": 1
+  },
+  {
+    "seed": 2,
+    "initial_in_band": 8,
+    "learned_in_band": 9,
+    "initial_distance": 1,
+    "learned_distance": 0
   },
   {
     "seed": 3,
-    "initial_in_band": 3,
+    "initial_in_band": 6,
     "learned_in_band": 9,
-    "initial_distance": 9,
+    "initial_distance": 6,
     "learned_distance": 0
   },
   {
     "seed": 4,
-    "initial_in_band": 2,
+    "initial_in_band": 3,
     "learned_in_band": 9,
-    "initial_distance": 10,
+    "initial_distance": 9,
     "learned_distance": 0
   },
   {
     "seed": 5,
     "initial_in_band": 3,
-    "learned_in_band": 7,
-    "initial_distance": 8,
-    "learned_distance": 2
+    "learned_in_band": 8,
+    "initial_distance": 7,
+    "learned_distance": 1
   },
   {
     "seed": 6,
-    "initial_in_band": 4,
+    "initial_in_band": 2,
     "learned_in_band": 8,
-    "initial_distance": 7,
+    "initial_distance": 9,
     "learned_distance": 1
   },
   {
     "seed": 7,
-    "initial_in_band": 5,
-    "learned_in_band": 8,
-    "initial_distance": 4,
-    "learned_distance": 1
+    "initial_in_band": 6,
+    "learned_in_band": 9,
+    "initial_distance": 3,
+    "learned_distance": 0
   },
   {
     "seed": 8,
-    "initial_in_band": 4,
-    "learned_in_band": 8,
-    "initial_distance": 8,
-    "learned_distance": 1
+    "initial_in_band": 9,
+    "learned_in_band": 7,
+    "initial_distance": 0,
+    "learned_distance": 2
   },
   {
     "seed": 9,
     "initial_in_band": 4,
-    "learned_in_band": 7,
-    "initial_distance": 7,
-    "learned_distance": 2
+    "learned_in_band": 9,
+    "initial_distance": 6,
+    "learned_distance": 0
   },
   {
     "seed": 10,
-    "initial_in_band": 3,
-    "learned_in_band": 9,
-    "initial_distance": 10,
-    "learned_distance": 0
+    "initial_in_band": 5,
+    "learned_in_band": 8,
+    "initial_distance": 5,
+    "learned_distance": 1
   },
   {
     "seed": 11,
-    "initial_in_band": 4,
-    "learned_in_band": 9,
-    "initial_distance": 9,
-    "learned_distance": 0
+    "initial_in_band": 3,
+    "learned_in_band": 8,
+    "initial_distance": 7,
+    "learned_distance": 1
   },
   {
     "seed": 12,
-    "initial_in_band": 2,
+    "initial_in_band": 3,
+    "learned_in_band": 8,
+    "initial_distance": 6,
+    "learned_distance": 1
+  },
+  {
+    "seed": 13,
+    "initial_in_band": 3,
     "learned_in_band": 7,
     "initial_distance": 8,
     "learned_distance": 2
   },
   {
-    "seed": 13,
-    "initial_in_band": 5,
-    "learned_in_band": 9,
-    "initial_distance": 4,
-    "learned_distance": 0
-  },
-  {
     "seed": 14,
-    "initial_in_band": 2,
+    "initial_in_band": 3,
     "learned_in_band": 9,
-    "initial_distance": 14,
+    "initial_distance": 12,
     "learned_distance": 0
   },
   {
     "seed": 15,
-    "initial_in_band": 5,
-    "learned_in_band": 7,
-    "initial_distance": 6,
-    "learned_distance": 2
+    "initial_in_band": 6,
+    "learned_in_band": 8,
+    "initial_distance": 4,
+    "learned_distance": 1
   },
   {
     "seed": 16,
-    "initial_in_band": 2,
+    "initial_in_band": 3,
     "learned_in_band": 9,
-    "initial_distance": 8,
+    "initial_distance": 7,
     "learned_distance": 0
   },
   {
     "seed": 17,
-    "initial_in_band": 2,
+    "initial_in_band": 4,
     "learned_in_band": 9,
-    "initial_distance": 9,
+    "initial_distance": 8,
     "learned_distance": 0
   },
   {
     "seed": 18,
     "initial_in_band": 3,
     "learned_in_band": 8,
-    "initial_distance": 10,
+    "initial_distance": 8,
     "learned_distance": 1
   },
   {

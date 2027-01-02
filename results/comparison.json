@@ -31,9 +31,9 @@
       },
       "headlines": 5,
       "forecast": {
-        "sports_fan": 5.95,
-        "entertainment_fan": 5.6,
-        "current_affairs_fan": 5.81
+        "sports_fan": 5.74,
+        "entertainment_fan": 5.65,
+        "current_affairs_fan": 5.6
       },
       "date": "2026-12-28",
       "scores": [
@@ -48,7 +48,7 @@
   {
     "initial": {
       "candidates": 69,
-      "layouts": 274,
+      "layouts": 172,
       "crossings": 8,
       "details_by_topic": {
         "current_affairs": 2,
@@ -64,15 +64,15 @@
       "date": "2026-12-29",
       "scores": [
         5,
-        4,
+        5,
         5
       ],
-      "in_band": 2,
-      "distance": 1
+      "in_band": 3,
+      "distance": 0
     },
     "learned": {
       "candidates": 69,
-      "layouts": 274,
+      "layouts": 172,
       "crossings": 7,
       "details_by_topic": {
         "sports": 1,
@@ -81,15 +81,15 @@
       },
       "headlines": 5,
       "forecast": {
-        "sports_fan": 5.95,
-        "entertainment_fan": 5.6,
-        "current_affairs_fan": 5.81
+        "sports_fan": 5.74,
+        "entertainment_fan": 5.65,
+        "current_affairs_fan": 5.6
       },
       "date": "2026-12-29",
       "scores": [
         6,
         6,
-        6
+        5
       ],
       "in_band": 3,
       "distance": 0
@@ -97,47 +97,49 @@
   },
   {
     "initial": {
-      "candidates": 62,
-      "layouts": 278,
-      "crossings": 8,
+      "candidates": 77,
+      "layouts": 250,
+      "crossings": 11,
       "details_by_topic": {
-        "sports": 2
+        "sports": 1,
+        "current_affairs": 1,
+        "entertainment": 1
       },
-      "headlines": 6,
+      "headlines": 5,
       "forecast": {
         "sports_fan": 4.0,
         "entertainment_fan": 4.0,
         "current_affairs_fan": 4.0
       },
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "scores": [
-        8,
-        7,
+        6,
+        6,
         6
       ],
-      "in_band": 1,
-      "distance": 3
+      "in_band": 3,
+      "distance": 0
     },
     "learned": {
-      "candidates": 62,
-      "layouts": 278,
-      "crossings": 7,
+      "candidates": 77,
+      "layouts": 250,
+      "crossings": 11,
       "details_by_topic": {
+        "sports": 1,
         "current_affairs": 1,
-        "entertainment": 1,
-        "sports": 1
+        "entertainment": 1
       },
       "headlines": 5,
       "forecast": {
-        "sports_fan": 5.95,
-        "entertainment_fan": 5.6,
-        "current_affairs_fan": 5.81
+        "sports_fan": 5.74,
+        "entertainment_fan": 5.65,
+        "current_affairs_fan": 5.6
       },
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "scores": [
         6,
-        5,
-        5
+        6,
+        6
       ],
       "in_band": 3,
       "distance": 0
