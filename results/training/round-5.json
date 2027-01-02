@@ -131,10 +131,6 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "5A",
-          "guess": "CUBA"
-        },
-        {
           "word": "4D",
           "guess": "RISHI"
         },
@@ -145,6 +141,10 @@
         {
           "word": "8D",
           "guess": "AYUB"
+        },
+        {
+          "word": "5A",
+          "guess": "CUBA"
         },
         {
           "word": "3D",
@@ -170,10 +170,6 @@
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "5A",
-          "guess": "CUBA"
-        },
-        {
           "word": "4D",
           "guess": "RISHI"
         },
@@ -182,12 +178,16 @@
           "guess": "SAJJANAR"
         },
         {
-          "word": "1A",
-          "guess": "ANAND"
+          "word": "5A",
+          "guess": "CUBA"
         },
         {
           "word": "3D",
           "guess": "DARAAR"
+        },
+        {
+          "word": "1A",
+          "guess": "ANAND"
         },
         {
           "word": "6D",
@@ -209,16 +209,16 @@
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "5A",
-          "guess": "CUBA"
-        },
-        {
           "word": "4D",
           "guess": "RISHI"
         },
         {
           "word": "7A",
           "guess": "SAJJANAR"
+        },
+        {
+          "word": "5A",
+          "guess": "CUBA"
         },
         {
           "word": "6D",

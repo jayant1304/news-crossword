@@ -143,6 +143,10 @@
           "guess": "SENSEX"
         },
         {
+          "word": "5D",
+          "guess": "XBOX"
+        },
+        {
           "word": "1A",
           "guess": "GILL"
         },
@@ -151,10 +155,6 @@
           "guess": "CLAUS"
         },
         {
-          "word": "5D",
-          "guess": "XBOX"
-        },
-        {
           "word": "8A",
           "guess": ""
         },
@@ -163,7 +163,7 @@
           "guess": ""
         }
       ],
-      "gave_up": false,
+      "gave_up": true,
       "words_solved": 5
     },
     {
@@ -171,19 +171,23 @@
       "attempts": [
         {
           "word": "8A",
-          "guess": "STANDING"
+          "guess": "DECEMBER"
         },
         {
           "word": "6D",
-          "guess": "SANTA"
+          "guess": "CLAUS"
         },
         {
           "word": "2D",
           "guess": "LIGHTS"
         },
         {
+          "word": "5D",
+          "guess": "XBOX"
+        },
+        {
           "word": "3A",
-          "guess": "PRICES"
+          "guess": "SENSEX"
         },
         {
           "word": "4D",
@@ -191,30 +195,30 @@
         },
         {
           "word": "7A",
-          "guess": "ACROSS"
+          "guess": ""
         },
         {
-          "word": "5D",
-          "guess": "SIGN"
+          "word": "1A",
+          "guess": ""
         }
       ],
-      "gave_up": true,
+      "gave_up": false,
       "words_solved": 3
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "6D",
-          "guess": "SANTA"
+          "word": "5D",
+          "guess": "XBOX"
         },
         {
           "word": "3A",
           "guess": "SENSEX"
         },
         {
-          "word": "5D",
-          "guess": "XBOX"
+          "word": "6D",
+          "guess": "EIGHT"
         },
         {
           "word": "7A",
@@ -222,7 +226,7 @@
         },
         {
           "word": "2D",
-          "guess": "ROCKET"
+          "guess": "FLIGHT"
         },
         {
           "word": "4D",
@@ -237,8 +241,8 @@
           "guess": ""
         }
       ],
-      "gave_up": false,
-      "words_solved": 3
+      "gave_up": true,
+      "words_solved": 2
     }
   ]
 }
