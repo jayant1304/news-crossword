@@ -45,6 +45,10 @@ class Policy:
                 self.attempts[who, kind] += 1
                 self.hits[who, kind] += int(a["guess"] == w["answer"])
 
+    def evidence(self):
+        return {p: {k: [self.hits[p, k], self.attempts[p, k]]
+                    for k in ("headline", "specialist", "outside")} for p in LIMITS}
+
     def create(self, stories, puzzle_id, seed):
         pool = list(candidates(stories))
         if len({e.story for e in pool}) < 8:
@@ -52,12 +56,12 @@ class Policy:
         rates = self.rates()
         best, count = None, 0
         for layout, crosses in layouts(pool, seed):
-            count += 1
             entries = [p.entry for p in layout]
             # Do not let another clue print a fill verbatim.
             answers = {e.answer for e in entries}
             if any(answers.intersection(tokens(e.clue)) for e in entries):
                 continue
+            count += 1
             topics = Counter(e.topic for e in entries)
             expected = {p: sum(rates[p, bucket(e.public, e.topic, p)] for e in entries)
                         for p in LIMITS}

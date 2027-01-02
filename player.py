@@ -2,6 +2,7 @@
 from collections import Counter
 from dataclasses import dataclass
 from math import log
+import re
 from news import STOP, tokens
 
 LIMITS = {"sports_fan": 3, "entertainment_fan": 4, "current_affairs_fan": 6}
@@ -19,6 +20,7 @@ class Reading:
     headline: Counter
     body: dict
     pairs: set
+    names: set
 
     def vocabulary(self):
         return self.headline.keys() | self.body.keys()
@@ -29,10 +31,15 @@ def reading_list(stories, persona):
     result = []
     for s in stories:
         words = tokens(s["title"])
-        pairs = {a + " " + b for a, b in zip(words, words[1:])}
+        # "Smith seals" should not have the same weight as "Steve Smith".
+        raw = re.findall("[A-Za-z]+", s["title"])
+        names = {w.upper() for w in raw if w[0].isupper()}
+        pairs = {(a + " " + b).upper() for a, b in zip(raw, raw[1:])
+                 if a[0].isupper() and b[0].isupper()}
         idx = s["index"] if persona == s["topic"] + "_fan" else {}
         pairs.update(idx.get("pairs", []))
-        result.append(Reading(Counter(words), dict(idx.get("terms", {})), pairs))
+        names.update(w for pair in pairs for w in pair.split())
+        result.append(Reading(Counter(words), dict(idx.get("terms", {})), pairs, names))
     return result
 
 
@@ -46,9 +53,6 @@ class Player:
         """Rank possible fills by story relevance, local context and crossings."""
         prompt = tokens(slot.clue)
         query = set(prompt) - STOP
-        left, _, right = slot.clue.partition("___")
-        prev = tokens(left)[-1:] if right or "___" in slot.clue else []
-        nxt = tokens(right)[:1]
         pattern = [letters.get(cell) for cell in slot.cells]
         fixed = len(pattern) - pattern.count(None)
         scores = {}
@@ -63,9 +67,11 @@ class Player:
                     continue
                 if any(k and k != ch for k, ch in zip(pattern, candidate)):
                     continue
-                adjacent = any(w + " " + candidate in r.pairs for w in prev)
-                adjacent |= any(candidate + " " + w in r.pairs for w in nxt)
-                evidence = (relevance + 4 * adjacent + 1.4 * (candidate in r.headline)
+                # A clue mentioning "Rohit" supports SHARMA if that pair was read.
+                adjacent = any(candidate + " " + w in r.pairs or
+                               w + " " + candidate in r.pairs for w in query)
+                evidence = (relevance + 4 * adjacent + (candidate in r.names)
+                            + 1.4 * (candidate in r.headline)
                             + .45 * log(1 + r.body.get(candidate, 0)) + 1.6 * fixed)
                 scores[candidate] = max(evidence, scores.get(candidate, 0))
         ranked = sorted(scores, key=lambda w: (-scores[w], w))

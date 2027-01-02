@@ -10,9 +10,9 @@ from unittest.mock import patch
 from clues import candidates
 from creator import Policy
 from game import mask, play
-from news import index_story, load_day, tokens
+from news import index_story, tokens
 from player import LIMITS, Player, reading_list
-from run import ROOT, run
+from run import ROOT, run, issue
 
 
 def read(path):
@@ -25,7 +25,7 @@ class EngineTests(unittest.TestCase):
         cls.folder = TemporaryDirectory()
         cls.out = Path(cls.folder.name)
         with redirect_stdout(io.StringIO()):
-            run(ROOT / "data", cls.out, 42, date(2027, 1, 1))
+            run(ROOT / "data", cls.out, 42, date(2027, 1, 2))
         cls.puzzles = [read(p) for p in sorted(cls.out.rglob("*.json"))
                        if p.stem.startswith(("round-", "final-"))]
 
@@ -37,6 +37,8 @@ class EngineTests(unittest.TestCase):
         for path in self.out.rglob("*"):
             if path.is_file():
                 original = ROOT / "results" / path.relative_to(self.out)
+                if path.name == "play.html":
+                    original = ROOT / "play.html"
                 self.assertEqual(path.read_text(encoding="utf8"), original.read_text(encoding="utf8"))
 
     def test_sources_and_geometry(self):
@@ -46,7 +48,7 @@ class EngineTests(unittest.TestCase):
             self.assertEqual(len(grid), 9)
             for row in grid:
                 self.assertRegex(row, r"^[A-Z#]{9}$")
-            stories = load_day(ROOT / "data" / (puzzle["news_date"] + ".json"))
+            stories = issue(ROOT / "data" / (puzzle["news_date"] + ".json"))
             possible = {(stories[e.story]["url"], e.answer, e.clue) for e in candidates(stories)}
             words = puzzle["words"]
             self.assertEqual(len({w["source"]["url"] for w in words}), 8)
@@ -118,19 +120,19 @@ class EngineTests(unittest.TestCase):
             self.assertEqual(record["after"], model.describe())
         for i in range(1, 4):
             puzzle = read(self.out / f"final-{i}.json")
-            data = load_day(ROOT / "data" / (puzzle["news_date"]+".json"))
+            data = issue(ROOT / "data" / (puzzle["news_date"]+".json"))
             again, _ = model.create(data, puzzle["puzzle_id"], 42)
             self.assertEqual(puzzle["words"], again["words"])
 
     def test_plays_reproduce_without_memory(self):
         for p in self.puzzles:
-            data = load_day(ROOT / "data" / (p["news_date"]+".json"))
+            data = issue(ROOT / "data" / (p["news_date"]+".json"))
             for trace in reversed(p["plays"]):
                 self.assertEqual(play(p["words"], data, trace["persona"]), trace)
 
     def test_submission_date_guard(self):
         with self.assertRaises(ValueError):
-            run(ROOT / "data", self.out, 42, date(2027, 1, 2))
+            run(ROOT / "data", self.out, 42, date(2027, 1, 3))
 
 
 if __name__ == "__main__":

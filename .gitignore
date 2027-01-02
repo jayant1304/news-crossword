@@ -3,3 +3,7 @@ __pycache__/
 .venv/
 scratch/
 dev/
+.env
+.env.*
+demo/
+live/
