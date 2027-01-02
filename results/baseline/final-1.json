@@ -147,10 +147,6 @@
           "guess": "PALASH"
         },
         {
-          "word": "1A",
-          "guess": "SRINAGAR"
-        },
-        {
           "word": "7A",
           "guess": "SAMSUNG"
         },
@@ -161,6 +157,10 @@
         {
           "word": "4D",
           "guess": "ASTANA"
+        },
+        {
+          "word": "1A",
+          "guess": "SRINAGAR"
         }
       ],
       "gave_up": false,
@@ -174,24 +174,16 @@
           "guess": "SAKSHI"
         },
         {
-          "word": "8A",
-          "guess": "KHAN"
-        },
-        {
           "word": "3D",
           "guess": "PALASH"
         },
         {
+          "word": "8A",
+          "guess": "KHAN"
+        },
+        {
           "word": "7A",
           "guess": "SAMSUNG"
-        },
-        {
-          "word": "1A",
-          "guess": "SRINAGAR"
-        },
-        {
-          "word": "2D",
-          "guess": "RAPID"
         },
         {
           "word": "6D",
@@ -200,6 +192,14 @@
         {
           "word": "4D",
           "guess": "ASTANA"
+        },
+        {
+          "word": "2D",
+          "guess": "RAPID"
+        },
+        {
+          "word": "1A",
+          "guess": "SRINAGAR"
         }
       ],
       "gave_up": false,

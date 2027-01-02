@@ -1,16 +1,16 @@
 {
   "puzzle_id": "final-3",
-  "news_date": "2026-12-31",
+  "news_date": "2027-01-01",
   "grid": [
-    "##P#A####",
-    "ZEALAND##",
-    "O#N#D####",
-    "H#T#H##A#",
-    "O##KARAN#",
-    "#B##A##D#",
-    "#ASAREERI",
-    "#N#####E#",
-    "#K#####W#"
+    "##K######",
+    "#IRON####",
+    "T#I#A##N#",
+    "AUSTRALIA",
+    "U#H#E##E#",
+    "F#N#N##M#",
+    "IRANDU#A#",
+    "Q###R##N#",
+    "###KARAN#"
   ],
   "words": [
     {
@@ -18,111 +18,111 @@
       "direction": "down",
       "row": 1,
       "col": 3,
-      "answer": "PANT",
-      "clue": "Aakash Chopra defended Rishabh ___’s batting approach",
+      "answer": "KRISHNA",
+      "clue": "Pullela Gopichand praised the ___ Khaitan badminton tournament",
       "topic": "sports",
       "source": {
-        "title": "‘All of us will get out’: Aakash Chopra on Rishabh Pant’s approach",
-        "url": "https://indianexpress.com/article/sports/cricket/r-ashwin-aakash-chopra-disagree-rishabh-pant-test-batting-approach-11028461/",
-        "published_date": "2026-12-31"
+        "title": "‘Continuity for over 30 years makes Krishna Khaitan badminton tournament special’ – Pullela Gopichand",
+        "url": "https://indianexpress.com/article/sports/badminton/krishna-khaitan-badminton-tournament-gopichand-hyderabad-legacy-11029720/",
+        "published_date": "2027-01-01"
       }
     },
     {
-      "id": "2D",
-      "direction": "down",
-      "row": 1,
-      "col": 5,
-      "answer": "AADHAAR",
-      "clue": "UIDAI extended the fee waiver for ___ email updates",
-      "topic": "current_affairs",
-      "source": {
-        "title": "Aadhaar email update free till December 31, 2027: UIDAI extends fee waiver",
-        "url": "https://indianexpress.com/article/india/aadhaar-email-update-free-till-december-2027-uidai-11028482/",
-        "published_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "3A",
+      "id": "2A",
       "direction": "across",
       "row": 2,
-      "col": 1,
-      "answer": "ZEALAND",
-      "clue": "Lyon missed selection for the New ___ series",
-      "topic": "sports",
+      "col": 2,
+      "answer": "IRON",
+      "clue": "India set emission targets for 255 ___ and steel plants",
+      "topic": "current_affairs",
       "source": {
-        "title": "Australia head coach McDonald stresses Nathan Lyon will be on India tour",
-        "url": "https://indianexpress.com/article/sports/cricket/steve-smith-nathan-lyon-india-vs-australia-bgt-2027-plans-11027845/",
-        "published_date": "2026-12-31"
+        "title": "255 iron and steel plants get emission targets; 745 firms under carbon market",
+        "url": "https://indianexpress.com/article/india/india-binding-carbon-targets-255-steel-plants-ccts-11029538/",
+        "published_date": "2027-01-01"
       }
     },
     {
       "id": "3D",
       "direction": "down",
       "row": 2,
-      "col": 1,
-      "answer": "ZOHO",
-      "clue": "___ reported a breach of customer billing records",
+      "col": 5,
+      "answer": "NARENDRA",
+      "clue": "The New Year message from Dhaka went to ___ Modi",
       "topic": "current_affairs",
       "source": {
-        "title": "Zoho says hackers accessed customer contact details and billing records in cyber attack",
-        "url": "https://indianexpress.com/article/technology/tech-news-technology/zoho-data-breach-hackers-customer-records-11027843/",
-        "published_date": "2026-12-31"
+        "title": "From Dhaka, a Jamdani kurta and a message: Past Hasina row, Rahman reaches out, calls for ties reset",
+        "url": "https://indianexpress.com/article/world/bangladesh-pm-tarique-rahman-new-year-greetings-narendra-modi-2027-india-ties-reset-sheikh-hasina-11029608/",
+        "published_date": "2027-01-01"
       }
     },
     {
       "id": "4D",
       "direction": "down",
-      "row": 4,
-      "col": 8,
-      "answer": "ANDREW",
-      "clue": "___ McDonald hopes to take Smith to India",
-      "topic": "sports",
-      "source": {
-        "title": "Ahead of BGT in India, Australia coach urges Steve Smith to not end Test career: ‘A very good player of spin’",
-        "url": "https://indianexpress.com/article/sports/cricket/steve-smith-retirement-border-gavaskar-trophy-india-australia-test-11028107/",
-        "published_date": "2026-12-31"
-      }
-    },
-    {
-      "id": "5A",
-      "direction": "across",
-      "row": 5,
-      "col": 4,
-      "answer": "KARAN",
-      "clue": "___ Johar hosted the Koffee episode with Malaika Arora",
+      "row": 3,
+      "col": 1,
+      "answer": "TAUFIQ",
+      "clue": "___ Qureshi used scrap for Hrithik Roshan’s Dhoom 2 entrance",
       "topic": "entertainment",
       "source": {
-        "title": "Malaika Arora names ex Arjun Kapoor as the ‘most consistent’ guest on Koffee With Karan",
-        "url": "https://indianexpress.com/article/entertainment/bollywood/malaika-arora-names-ex-arjun-kapoor-as-the-most-consistent-guest-on-koffee-with-karan-11028448/",
-        "published_date": "2026-12-31"
+        "title": "Ustad Taufiq Qureshi used ‘trash material’ to create the soundtrack for Hrithik Roshan’s Dhoom 2 entry",
+        "url": "https://indianexpress.com/article/entertainment/music/ustad-taufiq-qureshi-used-trash-material-to-create-the-soundtrack-for-hrithik-roshans-dhoom-2-entry-11029421/",
+        "published_date": "2027-01-01"
       }
     },
     {
-      "id": "6D",
+      "id": "5D",
       "direction": "down",
-      "row": 6,
-      "col": 2,
-      "answer": "BANK",
-      "clue": "ICICI ___ denied a cyberattack after its app went down",
-      "topic": "current_affairs",
+      "row": 3,
+      "col": 8,
+      "answer": "NIEMANN",
+      "clue": "Magnus Carlsen dismissed Hans ___’s swearing complaint",
+      "topic": "sports",
       "source": {
-        "title": "ICICI Bank site, app down, bank dismisses claims of cyberattack",
-        "url": "https://indianexpress.com/article/business/icici-bank-site-mobile-app-down-outage-cyberattacks-banks-11028503/",
-        "published_date": "2026-12-31"
+        "title": "Carlsen hits back at Hans Niemann’s swearing complaint: ‘Arbiter didn’t think it was anything’",
+        "url": "https://indianexpress.com/article/sports/chess/magnus-carlsen-reply-hans-niemann-swearing-complaint-world-blitz-11029871/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "AUSTRALIA",
+      "clue": "The ___ pacer still puts Tests first",
+      "topic": "sports",
+      "source": {
+        "title": "Mitchell Starc hints at retirement from white-ball cricket after 2027 World Cup: ‘Tests remain priority’",
+        "url": "https://indianexpress.com/article/sports/cricket/mitchell-starc-retirement-white-ball-2027-world-cup-test-cricket-11029201/",
+        "published_date": "2027-01-01"
       }
     },
     {
       "id": "7A",
       "direction": "across",
       "row": 7,
-      "col": 2,
-      "answer": "ASAREERI",
-      "clue": "Fahadh Faasil’s ___ lost its New Year release date",
+      "col": 1,
+      "answer": "IRANDU",
+      "clue": "Vishnu Vishal celebrated ___ Vaanam crossing Rs 100 crore",
       "topic": "entertainment",
       "source": {
-        "title": "Fahadh Faasil, C Prem Kumar’s Asareeri postponed; makers explain decision",
-        "url": "https://indianexpress.com/article/entertainment/tamil/fahadh-faasil-and-c-premkumar-film-asareeri-postponed-11028028/",
-        "published_date": "2026-12-31"
+        "title": "Vishnu Vishal gets emotional as Irandu Vaanam enters Rs 100 crore club: ‘Owe it all to you’",
+        "url": "https://indianexpress.com/article/entertainment/tamil/vishnu-vishal-gets-emotional-as-irandu-vaanam-enters-rs-100-crore-club-11029574/",
+        "published_date": "2027-01-01"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "KARAN",
+      "clue": "___ Johar’s Dharma Productions unveiled the poster",
+      "topic": "entertainment",
+      "source": {
+        "title": "Manju Warrier and a towering elephant: Odiyan’s first look hides more than it shows",
+        "url": "https://indianexpress.com/article/entertainment/malayalam/prithviraj-and-manju-warrier-film-odiyan-first-look-hides-more-than-it-shows-11029616/",
+        "published_date": "2027-01-01"
       }
     }
   ],
@@ -131,113 +131,113 @@
       "persona": "sports_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "PANT"
+          "word": "4D",
+          "guess": "TAUFIQ"
         },
         {
-          "word": "2D",
-          "guess": "AADHAAR"
+          "word": "5D",
+          "guess": "NIEMANN"
         },
         {
           "word": "7A",
-          "guess": "ASAREERI"
+          "guess": "IRANDU"
         },
         {
-          "word": "6D",
-          "guess": "BANK"
+          "word": "1D",
+          "guess": "KRISHNA"
         },
         {
-          "word": "4D",
-          "guess": "ANDREW"
+          "word": "2A",
+          "guess": "IRON"
         },
         {
-          "word": "5A",
-          "guess": "KARAN"
+          "word": "6A",
+          "guess": "AUSTRALIA"
+        },
+        {
+          "word": "8A",
+          "guess": "OFTEN"
         },
         {
           "word": "3D",
-          "guess": "ZOHO"
-        },
-        {
-          "word": "3A",
-          "guess": "ZEALAND"
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 8
+      "words_solved": 6
     },
     {
       "persona": "entertainment_fan",
       "attempts": [
         {
-          "word": "1D",
-          "guess": "PANT"
-        },
-        {
-          "word": "5A",
-          "guess": "KARAN"
-        },
-        {
-          "word": "2D",
-          "guess": "AADHAAR"
+          "word": "4D",
+          "guess": "TAUFIQ"
         },
         {
           "word": "7A",
-          "guess": "ASAREERI"
+          "guess": "IRANDU"
         },
         {
-          "word": "6D",
-          "guess": "BANK"
+          "word": "1D",
+          "guess": "KRISHNA"
+        },
+        {
+          "word": "5D",
+          "guess": "NIEMANN"
+        },
+        {
+          "word": "8A",
+          "guess": "KARAN"
+        },
+        {
+          "word": "2A",
+          "guess": "IRON"
+        },
+        {
+          "word": "6A",
+          "guess": ""
         },
         {
           "word": "3D",
-          "guess": "ZOHO"
-        },
-        {
-          "word": "4D",
-          "guess": "ANURAG"
-        },
-        {
-          "word": "3A",
-          "guess": "ZEALAND"
+          "guess": ""
         }
       ],
       "gave_up": false,
-      "words_solved": 7
+      "words_solved": 6
     },
     {
       "persona": "current_affairs_fan",
       "attempts": [
         {
-          "word": "2D",
-          "guess": "AADHAAR"
-        },
-        {
-          "word": "1D",
-          "guess": "PANT"
+          "word": "4D",
+          "guess": "TAUFIQ"
         },
         {
           "word": "7A",
-          "guess": "ASAREERI"
+          "guess": "IRANDU"
         },
         {
-          "word": "6D",
-          "guess": "BANK"
+          "word": "1D",
+          "guess": "KRISHNA"
+        },
+        {
+          "word": "5D",
+          "guess": "NIEMANN"
+        },
+        {
+          "word": "2A",
+          "guess": "IRON"
         },
         {
           "word": "3D",
-          "guess": "ZOHO"
+          "guess": "NARENDRA"
         },
         {
-          "word": "5A",
-          "guess": "KARAN"
-        },
-        {
-          "word": "4D",
+          "word": "8A",
           "guess": ""
         },
         {
-          "word": "3A",
+          "word": "6A",
           "guess": ""
         }
       ],

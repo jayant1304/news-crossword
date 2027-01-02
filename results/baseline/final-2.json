@@ -187,14 +187,14 @@
         },
         {
           "word": "2D",
-          "guess": "BASIC"
-        },
-        {
-          "word": "3A",
-          "guess": "USERS"
+          "guess": "DHOOM"
         },
         {
           "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
           "guess": ""
         },
         {
@@ -202,8 +202,8 @@
           "guess": ""
         }
       ],
-      "gave_up": true,
-      "words_solved": 4
+      "gave_up": false,
+      "words_solved": 5
     },
     {
       "persona": "current_affairs_fan",
